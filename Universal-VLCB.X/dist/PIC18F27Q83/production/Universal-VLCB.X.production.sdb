@@ -399,7 +399,7 @@ MODE_BOOT 14
 MODE_FCUCOMPAT_ON 16
 MODE_FCUCOMPAT_OFF 17
 ]
-"405
+"408
 [e E23266 VlcbConsumerEvUsage `uc
 CONSUMER_EV_NOT_SPECIFIED 0
 CONSUMER_EV_ACTIONS 1
@@ -417,7 +417,7 @@ EVENT_OFF 0
 EVENT_ON 1
 ]
 "398
-[e E23562 . `uc
+[e E23574 . `uc
 TIMED_RESPONSE_RESULT_FINISHED 0
 TIMED_RESPONSE_RESULT_RETRY 1
 TIMED_RESPONSE_RESULT_NEXT 2
@@ -447,14 +447,14 @@ FALSE 0
 TRUE 1
 ]
 "219
-[e E23649 . `uc
+[e E23661 . `uc
 SS_OFF 0
 SS_STOPPED 1
 SS_MOVING 2
 SS_STARTING 3
 ]
 "99 C:\Users\ianwh\github\Universal-VLCB/servo.c
-[e E23649 . `uc
+[e E23661 . `uc
 SS_OFF 0
 SS_STOPPED 1
 SS_MOVING 2
@@ -2255,17 +2255,17 @@ RECEIVED 1
 NOT_PROCESSED 0
 PROCESSED 1
 ]
-"848
+"849
 [e E23435 ServicePresent `uc
 NOT_PRESENT 0
 PRESENT 1
 ]
-"876
+"877
 [e E23277 . `uc
 EEPROM_NVM_TYPE 0
 FLASH_NVM_TYPE 1
 ]
-"979
+"980
 [e E22765 StatusDisplay `uc
 STATUS_OFF 0
 STATUS_UNINITIALISED 1
@@ -2281,7 +2281,7 @@ STATUS_RECEIVE_ERROR 10
 STATUS_MEMORY_FAULT 11
 STATUS_FATAL_ERROR 12
 ]
-"1113
+"1114
 [e E23098 VlcbCmdErrs `uc
 CMDERR_INV_CMD 1
 CMDERR_NOT_LRN 2
@@ -2297,7 +2297,7 @@ CMDERR_INV_EV_VALUE 11
 CMDERR_INV_NV_VALUE 12
 CMDERR_LRN_OTHER 13
 ]
-"1130
+"1131
 [e E23308 Boolean `uc
 FALSE 0
 TRUE 1
@@ -2452,7 +2452,7 @@ OPC_VCVS 164
 QUEUE_FAIL 0
 QUEUE_SUCCESS 1
 ]
-"239 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
+"241 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
 [e E23113 VlcbGrspCodes `uc
 GRSP_OK 0
 GRSP_UNKNOWN_NVM_TYPE 254
@@ -2461,12 +2461,12 @@ GRSP_INVALID_SERVICE 252
 GRSP_INVALID_COMMAND_PARAMETER 251
 GRSP_INVALID_MODE 250
 ]
-"348
+"350
 [e E23281 ValidTime `uc
 BAD_TIME 0
 GOOD_TIME 1
 ]
-"553
+"555
 [e E23277 . `uc
 EEPROM_NVM_TYPE 0
 FLASH_NVM_TYPE 1
@@ -2894,15 +2894,15 @@ EEPROM_NVM_TYPE 0
 FLASH_NVM_TYPE 1
 ]
 "207 C:\Users\ianwh\github/VLCBlib_PIC/boot.c
-[v _bootPowerUp bootPowerUp `(v  1 s 1 bootPowerUp ]
+[v _bootPowerUp bootPowerUp `R(v  1 s 1 bootPowerUp ]
 "241
 [v _bootProcessMessage bootProcessMessage `(E23341  1 s 1 bootProcessMessage ]
 "262
 [v _bootEsdData bootEsdData `(uc  1 s 1 bootEsdData ]
 "210 C:\Users\ianwh\github/VLCBlib_PIC/can18_can_2.c
-[v _canFactoryReset canFactoryReset `(v  1 s 1 canFactoryReset ]
+[v _canFactoryReset canFactoryReset `R(v  1 s 1 canFactoryReset ]
 "254
-[v _canPowerUp canPowerUp `(v  1 s 1 canPowerUp ]
+[v _canPowerUp canPowerUp `R(v  1 s 1 canPowerUp ]
 "370
 [v _receiveOverrun receiveOverrun `IIH(v  1 e 1 0 ]
 "389
@@ -2910,7 +2910,7 @@ FLASH_NVM_TYPE 1
 "411
 [v _canProcessMessage canProcessMessage `(E23508  1 s 1 canProcessMessage ]
 "443
-[v _canPoll canPoll `(v  1 s 1 canPoll ]
+[v _canPoll canPoll `R(v  1 s 1 canPoll ]
 "468
 [v _canEsdData canEsdData `(uc  1 s 1 canEsdData ]
 "147 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
@@ -2944,7 +2944,7 @@ FLASH_NVM_TYPE 1
 "956
 [v _CAN1_OperationModeGet CAN1_OperationModeGet `(E23641  1 e 1 0 ]
 "108 C:\Users\ianwh\github/VLCBlib_PIC/event_producer_happening.c
-[v _producerPowerUp producerPowerUp `(v  1 s 1 producerPowerUp ]
+[v _producerPowerUp producerPowerUp `R(v  1 s 1 producerPowerUp ]
 "124
 [v _producerProcessMessage producerProcessMessage `(E23291  1 s 1 producerProcessMessage ]
 "147 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
@@ -2960,9 +2960,9 @@ FLASH_NVM_TYPE 1
 "287
 [v _deleteHappeningRange deleteHappeningRange `(v  1 e 1 0 ]
 "353 C:\Users\ianwh\github/VLCBlib_PIC/event_teach_large.c
-[v _teachFactoryReset teachFactoryReset `(v  1 s 1 teachFactoryReset ]
+[v _teachFactoryReset teachFactoryReset `R(v  1 s 1 teachFactoryReset ]
 "360
-[v _teachPowerUp teachPowerUp `(v  1 s 1 teachPowerUp ]
+[v _teachPowerUp teachPowerUp `R(v  1 s 1 teachPowerUp ]
 "382
 [v _teachProcessMessage teachProcessMessage `(E23341  1 s 1 teachProcessMessage ]
 "495
@@ -3038,9 +3038,9 @@ FLASH_NVM_TYPE 1
 "96 C:\Users\ianwh\github/VLCBlib_PIC/messageQueue.c
 [v _pop pop `(*.39S188  1 e 3 0 ]
 "279 C:\Users\ianwh\github/VLCBlib_PIC/mns.c
-[v _mnsFactoryReset mnsFactoryReset `(v  1 s 1 mnsFactoryReset ]
+[v _mnsFactoryReset mnsFactoryReset `RR(v  1 s 1 mnsFactoryReset ]
 "297
-[v _mnsPowerUp mnsPowerUp `(v  1 s 1 mnsPowerUp ]
+[v _mnsPowerUp mnsPowerUp `RR(v  1 s 1 mnsPowerUp ]
 "358
 [v _mnsProcessMessage mnsProcessMessage `(E23341  1 s 1 mnsProcessMessage ]
 "609
@@ -3048,7 +3048,7 @@ FLASH_NVM_TYPE 1
 "639
 [v _updateModuleErrorStatus updateModuleErrorStatus `(v  1 e 1 0 ]
 "650
-[v _mnsPoll mnsPoll `(v  1 s 1 mnsPoll ]
+[v _mnsPoll mnsPoll `RR(v  1 s 1 mnsPoll ]
 "147 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
 "150
 [s S198 . 2 `uc 1 lo 1 0 `uc 1 hi 1 1 ]
@@ -3066,9 +3066,9 @@ FLASH_NVM_TYPE 1
 "943
 [v _mnsTRrqnpnCallback mnsTRrqnpnCallback `(E23475  1 e 1 0 ]
 "126 C:\Users\ianwh\github/VLCBlib_PIC/nv.c
-[v _nvFactoryReset nvFactoryReset `(v  1 s 1 nvFactoryReset ]
+[v _nvFactoryReset nvFactoryReset `R(v  1 s 1 nvFactoryReset ]
 "136
-[v _nvPowerUp nvPowerUp `(v  1 s 1 nvPowerUp ]
+[v _nvPowerUp nvPowerUp `R(v  1 s 1 nvPowerUp ]
 "147 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
 "150
 [s S198 . 2 `uc 1 lo 1 0 `uc 1 hi 1 1 ]
@@ -3090,27 +3090,27 @@ FLASH_NVM_TYPE 1
 [v _nvGetESDdata nvGetESDdata `(uc  1 s 1 nvGetESDdata ]
 "369
 [v _nvTRnvrdCallback nvTRnvrdCallback `(E23492  1 e 1 0 ]
-"156 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
+"158 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
 [v _initRomOps initRomOps `(v  1 e 1 0 ]
-"171
+"173
 [v _EEPROM_Read EEPROM_Read `(uc  1 e 1 0 ]
-"218
+"220
 [v _EEPROM_Write EEPROM_Write `(uc  1 e 1 0 ]
-"248
+"250
 [v _EEPROM_WriteNoVerify EEPROM_WriteNoVerify `(uc  1 e 1 0 ]
-"315
+"317
 [v _FLASH_Read FLASH_Read `(uc  1 s 1 FLASH_Read ]
-"344
+"346
 [v _eraseFlashBlock eraseFlashBlock `(v  1 e 1 0 ]
-"395
+"397
 [v _flushFlashBlock flushFlashBlock `(v  1 e 1 0 ]
-"469
+"471
 [v _loadFlashBlock loadFlashBlock `(v  1 e 1 0 ]
-"507
+"509
 [v _FLASH_Write FLASH_Write `(uc  1 e 1 0 ]
-"553
+"555
 [v _writeNVM writeNVM `(uc  1 e 1 0 ]
-"570
+"572
 [v _readNVM readNVM `(s  1 e 2 0 ]
 "77 C:\Users\ianwh\github/VLCBlib_PIC/statusLeds2.c
 [v _leds_powerUp leds_powerUp `(v  1 e 1 0 ]
@@ -3130,45 +3130,45 @@ FLASH_NVM_TYPE 1
 [v _startTimedResponse startTimedResponse `(v  1 e 1 0 ]
 "116
 [v _pollTimedResponse pollTimedResponse `(v  1 e 1 0 ]
-"833 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"834 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _findServiceIndex findServiceIndex `(uc  1 e 1 0 ]
-"848
+"849
 [v _have have `(E23602  1 e 1 0 ]
-"867
+"868
 [v _factoryReset factoryReset `(v  1 e 1 0 ]
-"886
+"887
 [v _powerUp powerUp `(v  1 s 1 powerUp ]
-"911
+"912
 [v _setTimedResponseDelay setTimedResponseDelay `(v  1 e 1 0 ]
-"922
+"923
 [v _pbDownTimer pbDownTimer `(uc  1 e 1 0 ]
-"941
+"942
 [v _pbUpTimer pbUpTimer `(uc  1 e 1 0 ]
-"966
+"967
 [v _checkPowerOnPb checkPowerOnPb `(v  1 s 1 checkPowerOnPb ]
-"1005
+"1006
 [v _poll poll `(v  1 s 1 poll ]
-"1108
+"1109
 [v _checkLen checkLen `(E23341  1 e 1 0 ]
-"1130
+"1131
 [v _isEvent isEvent `(E23475  1 e 1 0 ]
-"1157
+"1158
 [v _sendMessage2 sendMessage2 `(v  1 e 1 0 ]
-"1168
+"1169
 [v _sendMessage3 sendMessage3 `(v  1 e 1 0 ]
-"1180
+"1181
 [v _sendMessage4 sendMessage4 `(v  1 e 1 0 ]
-"1193
+"1194
 [v _sendMessage5 sendMessage5 `(v  1 e 1 0 ]
-"1207
+"1208
 [v _sendMessage6 sendMessage6 `(v  1 e 1 0 ]
-"1222
+"1223
 [v _sendMessage7 sendMessage7 `(v  1 e 1 0 ]
-"1238
+"1239
 [v _sendMessage sendMessage `(v  1 e 1 0 ]
-"1261
+"1262
 [v _main main `(v  1 e 1 0 ]
-"1369
+"1370
 [v _DEFAULT_ISR DEFAULT_ISR `IIH(v  1 e 1 0 ]
 "61 C:\Users\ianwh\github\Universal-VLCB/analogue.c
 [v _initAnalogue initAnalogue `(v  1 e 1 0 ]
@@ -3194,38 +3194,38 @@ FLASH_NVM_TYPE 1
 [v _setOutputPin setOutputPin `(v  1 e 1 0 ]
 [v i2_setOutputPin setOutputPin `(v  1 e 1 0 ]
 "111 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
-[v _consumer2QPowerUp consumer2QPowerUp `(v  1 s 1 consumer2QPowerUp ]
+[v _consumer2QPowerUp consumer2QPowerUp `R(v  1 s 1 consumer2QPowerUp ]
 "144
 [v _consumer2QProcessMessage consumer2QProcessMessage `(E23341  1 s 1 consumer2QProcessMessage ]
 "147 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
 "150
 [s S198 . 2 `uc 1 lo 1 0 `uc 1 hi 1 1 ]
-"388 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
+"391 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
 [u S201 DiagnosticVal 2 `us 1 asUint 2 0 `s 1 asInt 2 0 `S198 1 asBytes 2 0 ]
 [v _consumer2QGetDiagnostic consumer2QGetDiagnostic `(*.39S201  1 s 3 consumer2QGetDiagnostic ]
-"402
+"405
 [v _consumer2QEsdData consumer2QEsdData `(uc  1 s 1 consumer2QEsdData ]
-"420
+"423
 [v _isConsumedEvent isConsumedEvent `(uc  1 e 1 0 ]
-"438
+"441
 [v _pushTwoAction pushTwoAction `(E23308  1 e 1 0 ]
-"459
+"462
 [v _getTwoAction getTwoAction `(uc  1 e 1 0 ]
-"468
+"471
 [v _popTwoAction popTwoAction `(uc  1 e 1 0 ]
-"489
+"492
 [v _doneTwoAction doneTwoAction `(v  1 e 1 0 ]
-"498
+"501
 [v _peekTwoActionQueue peekTwoActionQueue `(uc  1 e 1 0 ]
-"528
+"531
 [v _deleteTwoActionQueue deleteTwoActionQueue `(v  1 e 1 0 ]
-"557
+"616
 [v _setExpeditedActions setExpeditedActions `(v  1 e 1 0 ]
-"564
+"623
 [v _setNormalActions setNormalActions `(v  1 e 1 0 ]
-"574
+"633
 [v _deleteActionRange deleteActionRange `(v  1 e 1 0 ]
-"607
+"666
 [v _consumerEventCheckLen consumerEventCheckLen `(E23341  1 s 1 consumerEventCheckLen ]
 "70 C:\Users\ianwh\github\Universal-VLCB/inputs.c
 [v _initInputScan initInputScan `(v  1 e 1 0 ]
@@ -3318,14 +3318,14 @@ FLASH_NVM_TYPE 1
 "397
 [v _doSOD doSOD `(v  1 e 1 0 ]
 "413
-[v _sodTRCallback sodTRCallback `(E23562  1 e 1 0 ]
+[v _sodTRCallback sodTRCallback `(E23574  1 e 1 0 ]
 "68 C:\Users\ianwh\github\Universal-VLCB/universalNv.c
 [v _APP_nvDefault APP_nvDefault `(uc  1 e 1 0 ]
 "99
 [v _APP_nvValueChanged APP_nvValueChanged `(v  1 e 1 0 ]
 "295
 [v _APP_nvValidate APP_nvValidate `(E23469  1 e 1 0 ]
-"345
+"348
 [v _defaultNVs defaultNVs `(v  1 e 1 0 ]
 "7 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\__lldiv.c
 [v ___lldiv __lldiv `(ul  1 e 4 0 ]
@@ -3362,7 +3362,7 @@ FLASH_NVM_TYPE 1
 [s S198 . 2 `uc 1 lo 1 0 `uc 1 hi 1 1 ]
 "76 C:\Users\ianwh\github/VLCBlib_PIC/boot.c
 [u S201 DiagnosticVal 2 `us 1 asUint 2 0 `s 1 asInt 2 0 `S198 1 asBytes 2 0 ]
-[s S206 Service 20 `uc 1 serviceNo 1 0 `uc 1 version 1 1 `*.38(v 1 factoryReset 3 2 `*.38(v 1 powerUp 3 5 `*.38(E23291 1 processMessage 3 8 `*.38(v 1 poll 3 11 `*.38(uc 1 getESDdata 3 14 `*.38(*.39S201 1 getDiagnostic 3 17 ]
+[s S206 Service 20 `uc 1 serviceNo 1 0 `uc 1 version 1 1 `*.38R(v 1 factoryReset 3 2 `*.38R(v 1 powerUp 3 5 `*.38(E23291 1 processMessage 3 8 `*.38R(v 1 poll 3 11 `*.38(uc 1 getESDdata 3 14 `*.38(*.39S201 1 getDiagnostic 3 17 ]
 [v _bootService bootService `CS206  1 e 20 0 ]
 "151
 [v _paramBlock paramBlock `C[32]uc  1 e 32 @2080 ]
@@ -3458,13 +3458,13 @@ FLASH_NVM_TYPE 1
 [v _nvService nvService `CS206  1 e 20 0 ]
 "107
 [v _nvCache nvCache `[128]uc  1 s 128 nvCache ]
-[s S6432 . 1 `uc 1 writeNeeded 1 0 :1:0 
+[s S6438 . 1 `uc 1 writeNeeded 1 0 :1:0 
 `uc 1 eraseNeeded 1 0 :1:1 
 ]
-"137 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
-[u S6435 . 1 `uc 1 asByte 1 0 `S6432 1 . 1 0 ]
-[v _flashFlags flashFlags `S6435  1 s 1 flashFlags ]
-"146
+"139 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
+[u S6441 . 1 `uc 1 asByte 1 0 `S6438 1 . 1 0 ]
+[v _flashFlags flashFlags `S6441  1 s 1 flashFlags ]
+"148
 [v _flashBlock flashBlock `um  1 s 3 flashBlock ]
 "60 C:\Users\ianwh\github/VLCBlib_PIC/statusLeds2.c
 [v _ledState ledState `[2]E23452  1 e 2 0 ]
@@ -3564,7 +3564,7 @@ FLASH_NVM_TYPE 1
 "200
 [v _services services `C[8]*.32CS206  1 e 16 0 ]
 "99 C:\Users\ianwh\github\Universal-VLCB/servo.c
-[v _servoState servoState `[16]E23649  1 e 16 0 ]
+[v _servoState servoState `[16]E23661  1 e 16 0 ]
 "100
 [v _currentPos currentPos `[16]uc  1 e 16 0 ]
 "101
@@ -3617,15 +3617,15 @@ FLASH_NVM_TYPE 1
 "441
 [u S1784 . 1 `S1775 1 . 1 0 ]
 [v _PIE3bits PIE3bits `VES1784  1 e 1 @1185 ]
-[s S6455 . 1 `uc 1 GO 1 0 :1:0 
+[s S6461 . 1 `uc 1 GO 1 0 :1:0 
 ]
 "540
-[s S6457 . 1 `uc 1 NOT_DONE 1 0 :1:0 
+[s S6463 . 1 `uc 1 NOT_DONE 1 0 :1:0 
 ]
-[s S6459 . 1 `uc 1 nDONE 1 0 :1:0 
+[s S6465 . 1 `uc 1 nDONE 1 0 :1:0 
 ]
-[u S6461 . 1 `S6455 1 . 1 0 `S6457 1 . 1 0 `S6459 1 . 1 0 ]
-[v _NVMCON0bits NVMCON0bits `VES6461  1 e 1 @64 ]
+[u S6467 . 1 `S6461 1 . 1 0 `S6463 1 . 1 0 `S6465 1 . 1 0 ]
+[v _NVMCON0bits NVMCON0bits `VES6467  1 e 1 @64 ]
 [s S1986 . 1 `uc 1 SPI2RXIE 1 0 :1:0 
 `uc 1 SPI2TXIE 1 0 :1:1 
 `uc 1 SPI2IE 1 0 :1:2 
@@ -3638,15 +3638,15 @@ FLASH_NVM_TYPE 1
 "565
 [u S1995 . 1 `S1986 1 . 1 0 ]
 [v _PIE5bits PIE5bits `VES1995  1 e 1 @1187 ]
-[s S6439 . 1 `uc 1 CMD 1 0 :3:0 
+[s S6445 . 1 `uc 1 CMD 1 0 :3:0 
 `uc 1 . 1 0 :4:3 
 `uc 1 WRERR 1 0 :1:7 
 ]
 "575
-[s S6443 . 1 `uc 1 NVMCMD 1 0 :3:0 
+[s S6449 . 1 `uc 1 NVMCMD 1 0 :3:0 
 ]
-[u S6445 . 1 `S6439 1 . 1 0 `S6443 1 . 1 0 ]
-[v _NVMCON1bits NVMCON1bits `VES6445  1 e 1 @65 ]
+[u S6451 . 1 `S6445 1 . 1 0 `S6449 1 . 1 0 ]
+[v _NVMCON1bits NVMCON1bits `VES6451  1 e 1 @65 ]
 "595
 [v _NVMLOCK NVMLOCK `VEuc  1 e 1 @66 ]
 "616
@@ -3711,7 +3711,7 @@ FLASH_NVM_TYPE 1
 [v _LATAbits LATAbits `VES369  1 e 1 @1214 ]
 "2262
 [v _LATB LATB `VEuc  1 e 1 @1215 ]
-[s S5376 . 1 `uc 1 LATB0 1 0 :1:0 
+[s S5382 . 1 `uc 1 LATB0 1 0 :1:0 
 `uc 1 LATB1 1 0 :1:1 
 `uc 1 LATB2 1 0 :1:2 
 `uc 1 LATB3 1 0 :1:3 
@@ -3721,8 +3721,8 @@ FLASH_NVM_TYPE 1
 `uc 1 LATB7 1 0 :1:7 
 ]
 "2279
-[u S5385 . 1 `S5376 1 . 1 0 ]
-[v _LATBbits LATBbits `VES5385  1 e 1 @1215 ]
+[u S5391 . 1 `S5382 1 . 1 0 ]
+[v _LATBbits LATBbits `VES5391  1 e 1 @1215 ]
 "2324
 [v _LATC LATC `VEuc  1 e 1 @1216 ]
 "2386
@@ -3757,7 +3757,7 @@ FLASH_NVM_TYPE 1
 [v _TRISC TRISC `VEuc  1 e 1 @1224 ]
 "2593
 [v _PORTA PORTA `VEuc  1 e 1 @1230 ]
-[s S4794 . 1 `uc 1 RA0 1 0 :1:0 
+[s S4797 . 1 `uc 1 RA0 1 0 :1:0 
 `uc 1 RA1 1 0 :1:1 
 `uc 1 RA2 1 0 :1:2 
 `uc 1 RA3 1 0 :1:3 
@@ -3767,8 +3767,8 @@ FLASH_NVM_TYPE 1
 `uc 1 RA7 1 0 :1:7 
 ]
 "2610
-[u S4803 . 1 `S4794 1 . 1 0 ]
-[v _PORTAbits PORTAbits `VES4803  1 e 1 @1230 ]
+[u S4806 . 1 `S4797 1 . 1 0 ]
+[v _PORTAbits PORTAbits `VES4806  1 e 1 @1230 ]
 "2655
 [v _PORTB PORTB `VEuc  1 e 1 @1231 ]
 "2717
@@ -3795,11 +3795,11 @@ FLASH_NVM_TYPE 1
 [v _TBLPTRH TBLPTRH `VEuc  1 e 1 @1271 ]
 "3805
 [v _TBLPTRU TBLPTRU `VEuc  1 e 1 @1272 ]
-[s S5965 . 1 `uc 1 NDIV 1 0 :4:0 
+[s S5971 . 1 `uc 1 NDIV 1 0 :4:0 
 `uc 1 NOSC 1 0 :3:4 
 ]
 "5299
-[s S5968 . 1 `uc 1 NDIV0 1 0 :1:0 
+[s S5974 . 1 `uc 1 NDIV0 1 0 :1:0 
 `uc 1 NDIV1 1 0 :1:1 
 `uc 1 NDIV2 1 0 :1:2 
 `uc 1 NDIV3 1 0 :1:3 
@@ -3807,9 +3807,9 @@ FLASH_NVM_TYPE 1
 `uc 1 NOSC1 1 0 :1:5 
 `uc 1 NOSC2 1 0 :1:6 
 ]
-[u S5976 . 1 `S5965 1 . 1 0 `S5968 1 . 1 0 ]
-[v _OSCCON1bits OSCCON1bits `VES5976  1 e 1 @173 ]
-[s S5991 . 1 `uc 1 . 1 0 :3:0 
+[u S5982 . 1 `S5971 1 . 1 0 `S5974 1 . 1 0 ]
+[v _OSCCON1bits OSCCON1bits `VES5982  1 e 1 @173 ]
+[s S5997 . 1 `uc 1 . 1 0 :3:0 
 `uc 1 NOSCR 1 0 :1:3 
 `uc 1 ORDY 1 0 :1:4 
 `uc 1 . 1 0 :1:5 
@@ -3817,8 +3817,8 @@ FLASH_NVM_TYPE 1
 `uc 1 CSWHOLD 1 0 :1:7 
 ]
 "5434
-[u S5998 . 1 `S5991 1 . 1 0 ]
-[v _OSCCON3bits OSCCON3bits `VES5998  1 e 1 @175 ]
+[u S6004 . 1 `S5997 1 . 1 0 ]
+[v _OSCCON3bits OSCCON3bits `VES6004  1 e 1 @175 ]
 "8887
 [v _C1CONL C1CONL `VEuc  1 e 1 @256 ]
 "8946
@@ -4056,43 +4056,43 @@ FLASH_NVM_TYPE 1
 [v _TMR0L TMR0L `VEuc  1 e 1 @792 ]
 "38185
 [v _TMR0H TMR0H `VEuc  1 e 1 @793 ]
-[s S5508 . 1 `uc 1 OUTPS 1 0 :4:0 
+[s S5514 . 1 `uc 1 OUTPS 1 0 :4:0 
 `uc 1 MD16 1 0 :1:4 
 `uc 1 OUT 1 0 :1:5 
 `uc 1 . 1 0 :1:6 
 `uc 1 EN 1 0 :1:7 
 ]
 "38473
-[s S5514 . 1 `uc 1 T0OUTPS 1 0 :4:0 
+[s S5520 . 1 `uc 1 T0OUTPS 1 0 :4:0 
 `uc 1 T0MD16 1 0 :1:4 
 `uc 1 T0OUT 1 0 :1:5 
 `uc 1 . 1 0 :1:6 
 `uc 1 T0EN 1 0 :1:7 
 ]
 "38473
-[s S5520 . 1 `uc 1 OUTPS0 1 0 :1:0 
+[s S5526 . 1 `uc 1 OUTPS0 1 0 :1:0 
 `uc 1 OUTPS1 1 0 :1:1 
 `uc 1 OUTPS2 1 0 :1:2 
 `uc 1 OUTPS3 1 0 :1:3 
 `uc 1 T016BIT 1 0 :1:4 
 ]
 "38473
-[s S5526 . 1 `uc 1 T0OUTPS0 1 0 :1:0 
+[s S5532 . 1 `uc 1 T0OUTPS0 1 0 :1:0 
 `uc 1 T0OUTPS1 1 0 :1:1 
 `uc 1 T0OUTPS2 1 0 :1:2 
 `uc 1 T0OUTPS3 1 0 :1:3 
 ]
 "38473
-[u S5531 . 1 `S5508 1 . 1 0 `S5514 1 . 1 0 `S5520 1 . 1 0 `S5526 1 . 1 0 ]
+[u S5537 . 1 `S5514 1 . 1 0 `S5520 1 . 1 0 `S5526 1 . 1 0 `S5532 1 . 1 0 ]
 "38473
 "38473
-[v _T0CON0bits T0CON0bits `VES5531  1 e 1 @794 ]
-[s S5450 . 1 `uc 1 CKPS 1 0 :4:0 
+[v _T0CON0bits T0CON0bits `VES5537  1 e 1 @794 ]
+[s S5456 . 1 `uc 1 CKPS 1 0 :4:0 
 `uc 1 ASYNC 1 0 :1:4 
 `uc 1 CS 1 0 :3:5 
 ]
 "38600
-[s S5454 . 1 `uc 1 CKPS0 1 0 :1:0 
+[s S5460 . 1 `uc 1 CKPS0 1 0 :1:0 
 `uc 1 CKPS1 1 0 :1:1 
 `uc 1 CKPS2 1 0 :1:2 
 `uc 1 CKPS3 1 0 :1:3 
@@ -4102,12 +4102,12 @@ FLASH_NVM_TYPE 1
 `uc 1 CS2 1 0 :1:7 
 ]
 "38600
-[s S5463 . 1 `uc 1 T0CKPS 1 0 :4:0 
+[s S5469 . 1 `uc 1 T0CKPS 1 0 :4:0 
 `uc 1 . 1 0 :1:4 
 `uc 1 T0CS 1 0 :3:5 
 ]
 "38600
-[s S5467 . 1 `uc 1 T0CKPS0 1 0 :1:0 
+[s S5473 . 1 `uc 1 T0CKPS0 1 0 :1:0 
 `uc 1 T0CKPS1 1 0 :1:1 
 `uc 1 T0CKPS2 1 0 :1:2 
 `uc 1 T0CKPS3 1 0 :1:3 
@@ -4117,10 +4117,10 @@ FLASH_NVM_TYPE 1
 `uc 1 T0CS2 1 0 :1:7 
 ]
 "38600
-[u S5476 . 1 `S5450 1 . 1 0 `S5454 1 . 1 0 `S5463 1 . 1 0 `S5467 1 . 1 0 ]
+[u S5482 . 1 `S5456 1 . 1 0 `S5460 1 . 1 0 `S5469 1 . 1 0 `S5473 1 . 1 0 ]
 "38600
 "38600
-[v _T0CON1bits T0CON1bits `VES5476  1 e 1 @795 ]
+[v _T0CON1bits T0CON1bits `VES5482  1 e 1 @795 ]
 "38705
 [v _TMR1 TMR1 `VEus  1 e 2 @796 ]
 "38712
@@ -4397,13 +4397,13 @@ FLASH_NVM_TYPE 1
 [v _WPUC WPUC `VEuc  1 e 1 @1041 ]
 "63152
 [v _IVTLOCK IVTLOCK `VEuc  1 e 1 @1113 ]
-[s S6024 . 1 `uc 1 IVTLOCKED 1 0 :1:0 
+[s S6030 . 1 `uc 1 IVTLOCKED 1 0 :1:0 
 ]
 "63162
-[u S6026 . 1 `S6024 1 . 1 0 ]
+[u S6032 . 1 `S6030 1 . 1 0 ]
 "63162
 "63162
-[v _IVTLOCKbits IVTLOCKbits `VES6026  1 e 1 @1113 ]
+[v _IVTLOCKbits IVTLOCKbits `VES6032  1 e 1 @1113 ]
 "63358
 [v _IVTBASEL IVTBASEL `VEuc  1 e 1 @1117 ]
 "63420
@@ -4442,21 +4442,21 @@ FLASH_NVM_TYPE 1
 "65512
 "65512
 [v _PWM4CONbits PWM4CONbits `VES2543  1 e 1 @1174 ]
-"1261 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"1262 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _main main `(v  1 e 1 0 ]
 {
+"1264
+[v main@t2 t2 `uc  1 a 1 13 ]
+[v main@t1 t1 `uc  1 a 1 12 ]
 "1263
-[v main@t2 t2 `uc  1 a 1 113 ]
-[v main@t1 t1 `uc  1 a 1 112 ]
-"1262
-[v main@i i `uc  1 a 1 111 ]
-"1349
+[v main@i i `uc  1 a 1 11 ]
+"1350
 } 0
 "240 C:\Users\ianwh\github\Universal-VLCB/main.c
 [v _setup setup `(v  1 e 1 0 ]
 {
 "242
-[v setup@pu pu `uc  1 a 1 11 ]
+[v setup@pu pu `uc  1 a 1 34 ]
 "368
 } 0
 "93 C:\Users\ianwh\github\Universal-VLCB/universalEvents.c
@@ -4468,7 +4468,7 @@ FLASH_NVM_TYPE 1
 [v _initServos initServos `(v  1 e 1 0 ]
 {
 "125
-[v initServos@io io `uc  1 a 1 2 ]
+[v initServos@io io `uc  1 a 1 23 ]
 "179
 } 0
 "154 C:\Users\ianwh\github\Universal-VLCB/outputs.c
@@ -4476,23 +4476,23 @@ FLASH_NVM_TYPE 1
 {
 [v setOutputPosition@io io `uc  1 p 1 wreg ]
 [v setOutputPosition@io io `uc  1 p 1 wreg ]
-[v setOutputPosition@pos pos `uc  1 p 1 39 ]
-[v setOutputPosition@type type `uc  1 p 1 40 ]
-[v setOutputPosition@io io `uc  1 p 1 41 ]
+[v setOutputPosition@pos pos `uc  1 p 1 15 ]
+[v setOutputPosition@type type `uc  1 p 1 16 ]
+[v setOutputPosition@io io `uc  1 p 1 17 ]
 "182
 } 0
 "86 C:\Users\ianwh\github\Universal-VLCB/digitalOut.c
 [v _initOutputs initOutputs `(v  1 e 1 0 ]
 {
 "88
-[v initOutputs@io io `uc  1 a 1 24 ]
+[v initOutputs@io io `uc  1 a 1 0 ]
 "93
 } 0
 "70 C:\Users\ianwh\github\Universal-VLCB/inputs.c
 [v _initInputScan initInputScan `(v  1 e 1 0 ]
 {
 "72
-[v initInputScan@input input `uc  1 a 1 39 ]
+[v initInputScan@input input `uc  1 a 1 15 ]
 "83
 } 0
 "61 C:\Users\ianwh\github\Universal-VLCB/analogue.c
@@ -4500,68 +4500,68 @@ FLASH_NVM_TYPE 1
 {
 "83
 } 0
-"886 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"887 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _powerUp powerUp `(v  1 s 1 powerUp ]
 {
-"887
-[v powerUp@i i `uc  1 a 1 24 ]
-"901
+"888
+[v powerUp@i i `uc  1 a 1 43 ]
+"902
 } 0
 "108 C:\Users\ianwh\github/VLCBlib_PIC/event_producer_happening.c
-[v _producerPowerUp producerPowerUp `(v  1 s 1 producerPowerUp ]
+[v _producerPowerUp producerPowerUp `R(v  1 s 1 producerPowerUp ]
 {
 "109
-[v producerPowerUp@i i `uc  1 a 1 24 ]
+[v producerPowerUp@i i `uc  1 a 1 0 ]
 "114
-} 0
+} 1
 "136 C:\Users\ianwh\github/VLCBlib_PIC/nv.c
-[v _nvPowerUp nvPowerUp `(v  1 s 1 nvPowerUp ]
+[v _nvPowerUp nvPowerUp `R(v  1 s 1 nvPowerUp ]
 {
 "138
-[v nvPowerUp@i i `uc  1 a 1 41 ]
+[v nvPowerUp@i i `uc  1 a 1 0 ]
 "147
-} 0
+} 1
 "297 C:\Users\ianwh\github/VLCBlib_PIC/mns.c
-[v _mnsPowerUp mnsPowerUp `(v  1 s 1 mnsPowerUp ]
+[v _mnsPowerUp mnsPowerUp `RR(v  1 s 1 mnsPowerUp ]
 {
 "298
-[v mnsPowerUp@temp temp `i  1 a 2 37 ]
+[v _temp temp `i  1 a 2 0 ]
 "299
-[v mnsPowerUp@i i `uc  1 a 1 36 ]
+[v _i i `uc  1 a 1 2 ]
 "348
-} 0
+} 3
 "254 C:\Users\ianwh\github/VLCBlib_PIC/can18_can_2.c
-[v _canPowerUp canPowerUp `(v  1 s 1 canPowerUp ]
+[v _canPowerUp canPowerUp `R(v  1 s 1 canPowerUp ]
 {
 "255
-[v canPowerUp@temp temp `i  1 a 2 36 ]
+[v canPowerUp@temp temp `i  1 a 2 0 ]
 "365
-} 0
+} 2
 "207 C:\Users\ianwh\github/VLCBlib_PIC/boot.c
-[v _bootPowerUp bootPowerUp `(v  1 s 1 bootPowerUp ]
+[v _bootPowerUp bootPowerUp `R(v  1 s 1 bootPowerUp ]
 {
 "208
-[v bootPowerUp@a a `um  1 a 3 39 ]
+[v bootPowerUp@a a `um  1 a 3 0 ]
 "209
-[v bootPowerUp@i i `uc  1 a 1 38 ]
+[v bootPowerUp@i i `uc  1 a 1 3 ]
 "211
-[v bootPowerUp@found found `uc  1 a 1 37 ]
+[v bootPowerUp@found found `uc  1 a 1 4 ]
 "210
-[v bootPowerUp@b b `uc  1 a 1 36 ]
+[v bootPowerUp@b b `uc  1 a 1 5 ]
 "234
-} 0
+} 6
 "111 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
-[v _consumer2QPowerUp consumer2QPowerUp `(v  1 s 1 consumer2QPowerUp ]
+[v _consumer2QPowerUp consumer2QPowerUp `R(v  1 s 1 consumer2QPowerUp ]
 {
 "123
 } 0
 "360 C:\Users\ianwh\github/VLCBlib_PIC/event_teach_large.c
-[v _teachPowerUp teachPowerUp `(v  1 s 1 teachPowerUp ]
+[v _teachPowerUp teachPowerUp `R(v  1 s 1 teachPowerUp ]
 {
 "361
-[v teachPowerUp@i i `uc  1 a 1 21 ]
+[v teachPowerUp@i i `uc  1 a 1 0 ]
 "373
-} 0
+} 1
 "77 C:\Users\ianwh\github/VLCBlib_PIC/statusLeds2.c
 [v _leds_powerUp leds_powerUp `(v  1 e 1 0 ]
 {
@@ -4577,12 +4577,12 @@ FLASH_NVM_TYPE 1
 {
 [v initTicker@priority priority `uc  1 p 1 wreg ]
 "102
-[v initTicker@i i `uc  1 a 1 27 ]
-[v initTicker@divider divider `uc  1 a 1 26 ]
+[v initTicker@i i `uc  1 a 1 3 ]
+[v initTicker@divider divider `uc  1 a 1 2 ]
 "101
 [v initTicker@priority priority `uc  1 p 1 wreg ]
 "104
-[v initTicker@priority priority `uc  1 p 1 25 ]
+[v initTicker@priority priority `uc  1 p 1 1 ]
 "147
 } 0
 "923 C:\Users\ianwh\github/VLCBlib_PIC/can18_can_2.c
@@ -4590,11 +4590,11 @@ FLASH_NVM_TYPE 1
 {
 [v CAN1_OperationModeSet@requestMode requestMode `CE23641  1 p 1 wreg ]
 "925
-[v CAN1_OperationModeSet@status status `E23650  1 a 1 24 ]
+[v CAN1_OperationModeSet@status status `E23650  1 a 1 0 ]
 "923
 [v CAN1_OperationModeSet@requestMode requestMode `CE23641  1 p 1 wreg ]
 "925
-[v CAN1_OperationModeSet@requestMode requestMode `CE23641  1 p 1 25 ]
+[v CAN1_OperationModeSet@requestMode requestMode `CE23641  1 p 1 1 ]
 "949
 } 0
 "956
@@ -4602,40 +4602,40 @@ FLASH_NVM_TYPE 1
 {
 "959
 } 0
-"1005 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"1006 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _poll poll `(v  1 s 1 poll ]
 {
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
-"1007
-[v poll@m m `S188  1 a 9 6 ]
-"1006
-[v poll@i i `uc  1 a 1 5 ]
 "1008
-[v poll@handled handled `E23341  1 a 1 4 ]
-"1057
+[v poll@m m `S188  1 a 9 2 ]
+"1007
+[v poll@i i `uc  1 a 1 1 ]
+"1009
+[v poll@handled handled `E23341  1 a 1 0 ]
+"1058
 } 0
 "124 C:\Users\ianwh\github/VLCBlib_PIC/event_producer_happening.c
 [v _producerProcessMessage producerProcessMessage `(E23291  1 s 1 producerProcessMessage ]
 {
 "127
-[v producerProcessMessage@ev ev `s  1 a 2 100 ]
+[v producerProcessMessage@ev ev `s  1 a 2 120 ]
 "125
-[v producerProcessMessage@index index `uc  1 a 1 103 ]
+[v producerProcessMessage@index index `uc  1 a 1 123 ]
 "126
-[v producerProcessMessage@h h `uc  1 a 1 102 ]
+[v producerProcessMessage@h h `uc  1 a 1 122 ]
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
 "124
-[v producerProcessMessage@m m `*.39S188  1 p 2 92 ]
+[v producerProcessMessage@m m `*.39S188  1 p 2 112 ]
 "172
 } 0
 "240 C:\Users\ianwh\github/VLCBlib_PIC/nv.c
 [v _nvProcessMessage nvProcessMessage `(E23341  1 s 1 nvProcessMessage ]
 {
 "241
-[v nvProcessMessage@valueOrError valueOrError `s  1 a 2 96 ]
+[v nvProcessMessage@valueOrError valueOrError `s  1 a 2 116 ]
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
 "240
-[v nvProcessMessage@m m `*.39S188  1 p 2 92 ]
+[v nvProcessMessage@m m `*.39S188  1 p 2 112 ]
 "345
 } 0
 "358 C:\Users\ianwh\github/VLCBlib_PIC/mns.c
@@ -4644,87 +4644,87 @@ FLASH_NVM_TYPE 1
 [s S198 . 2 `uc 1 lo 1 0 `uc 1 hi 1 1 ]
 "510
 [u S201 DiagnosticVal 2 `us 1 asUint 2 0 `s 1 asInt 2 0 `S198 1 asBytes 2 0 ]
-[v mnsProcessMessage@d d `*.39S201  1 a 2 96 ]
+[v mnsProcessMessage@d d `*.39S201  1 a 2 140 ]
 "362
-[v mnsProcessMessage@newMode newMode `uc  1 a 1 98 ]
+[v mnsProcessMessage@newMode newMode `uc  1 a 1 142 ]
 "359
-[v mnsProcessMessage@i i `uc  1 a 1 94 ]
+[v mnsProcessMessage@i i `uc  1 a 1 138 ]
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
 "358
-[v mnsProcessMessage@m m `*.39S188  1 p 2 92 ]
+[v mnsProcessMessage@m m `*.39S188  1 p 2 112 ]
 "603
 } 0
 "411 C:\Users\ianwh\github/VLCBlib_PIC/can18_can_2.c
 [v _canProcessMessage canProcessMessage `(E23508  1 s 1 canProcessMessage ]
 {
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
-[v canProcessMessage@m m `*.39S188  1 p 2 92 ]
+[v canProcessMessage@m m `*.39S188  1 p 2 112 ]
 "435
 } 0
 "241 C:\Users\ianwh\github/VLCBlib_PIC/boot.c
 [v _bootProcessMessage bootProcessMessage `(E23341  1 s 1 bootProcessMessage ]
 {
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
-[v bootProcessMessage@m m `*.39S188  1 p 2 92 ]
+[v bootProcessMessage@m m `*.39S188  1 p 2 112 ]
 "255
 } 0
 "144 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
 [v _consumer2QProcessMessage consumer2QProcessMessage `(E23341  1 s 1 consumer2QProcessMessage ]
 {
-"302
-[v consumer2QProcessMessage@nextSimultaneous nextSimultaneous `uc  1 a 1 105 ]
 "303
-[v consumer2QProcessMessage@firstAction firstAction `uc  1 a 1 103 ]
+[v consumer2QProcessMessage@nextSimultaneous nextSimultaneous `uc  1 a 1 125 ]
+"300
+[v consumer2QProcessMessage@firstAction firstAction `uc  1 a 1 124 ]
 "299
-[v consumer2QProcessMessage@nextAction nextAction `uc  1 a 1 102 ]
+[v consumer2QProcessMessage@nextAction nextAction `uc  1 a 1 123 ]
 "153
-[v consumer2QProcessMessage@enn enn `us  1 a 2 100 ]
+[v consumer2QProcessMessage@enn enn `us  1 a 2 120 ]
 "149
-[v consumer2QProcessMessage@action action `uc  1 a 1 110 ]
+[v consumer2QProcessMessage@action action `uc  1 a 1 130 ]
 "148
-[v consumer2QProcessMessage@e e `uc  1 a 1 109 ]
+[v consumer2QProcessMessage@e e `uc  1 a 1 129 ]
 "151
-[v consumer2QProcessMessage@ca ca `uc  1 a 1 108 ]
+[v consumer2QProcessMessage@ca ca `uc  1 a 1 128 ]
 "150
-[v consumer2QProcessMessage@masked_action masked_action `uc  1 a 1 107 ]
+[v consumer2QProcessMessage@masked_action masked_action `uc  1 a 1 127 ]
 "152
-[v consumer2QProcessMessage@io io `uc  1 a 1 106 ]
+[v consumer2QProcessMessage@io io `uc  1 a 1 126 ]
 "146
-[v consumer2QProcessMessage@tableIndex tableIndex `uc  1 a 1 104 ]
+[v consumer2QProcessMessage@tableIndex tableIndex `uc  1 a 1 122 ]
 "222
-[v consumer2QProcessMessage@opc opc `uc  1 a 1 99 ]
+[v consumer2QProcessMessage@opc opc `uc  1 a 1 119 ]
 "147
-[v consumer2QProcessMessage@change change `c  1 a 1 98 ]
+[v consumer2QProcessMessage@change change `c  1 a 1 118 ]
 "145
-[v consumer2QProcessMessage@end end `uc  1 a 1 97 ]
+[v consumer2QProcessMessage@end end `uc  1 a 1 117 ]
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
 "144
-[v consumer2QProcessMessage@m m `*.39S188  1 p 2 92 ]
-"380
+[v consumer2QProcessMessage@m m `*.39S188  1 p 2 112 ]
+"383
 } 0
 "382 C:\Users\ianwh\github/VLCBlib_PIC/event_teach_large.c
 [v _teachProcessMessage teachProcessMessage `(E23341  1 s 1 teachProcessMessage ]
 {
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
-[v teachProcessMessage@m m `*.39S188  1 p 2 92 ]
+[v teachProcessMessage@m m `*.39S188  1 p 2 112 ]
 "486
 } 0
 "495
 [v _teachCheckLen teachCheckLen `(E23341  1 s 1 teachCheckLen ]
 {
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
-[v teachCheckLen@m m `*.39S188  1 p 2 24 ]
-[v teachCheckLen@needed needed `uc  1 p 1 26 ]
-[v teachCheckLen@learn learn `uc  1 p 1 27 ]
+[v teachCheckLen@m m `*.39S188  1 p 2 47 ]
+[v teachCheckLen@needed needed `uc  1 p 1 49 ]
+[v teachCheckLen@learn learn `uc  1 p 1 50 ]
 "511
 } 0
 "640
 [v _doRqevn doRqevn `(v  1 s 1 doRqevn ]
 {
 "643
-[v doRqevn@i i `uc  1 a 1 18 ]
+[v doRqevn@i i `uc  1 a 1 41 ]
 "642
-[v doRqevn@count count `uc  1 a 1 17 ]
+[v doRqevn@count count `uc  1 a 1 40 ]
 "650
 } 0
 "710
@@ -4732,16 +4732,16 @@ FLASH_NVM_TYPE 1
 {
 [v doReval@enNum enNum `uc  1 p 1 wreg ]
 "726
-[v doReval@evVal evVal `i  1 a 2 23 ]
+[v doReval@evVal evVal `i  1 a 2 46 ]
 "714
-[v doReval@tableIndex tableIndex `uc  1 a 1 25 ]
+[v doReval@tableIndex tableIndex `uc  1 a 1 48 ]
 "713
-[v doReval@evIndex evIndex `uc  1 a 1 21 ]
+[v doReval@evIndex evIndex `uc  1 a 1 44 ]
 "710
 [v doReval@enNum enNum `uc  1 p 1 wreg ]
-[v doReval@evNum evNum `uc  1 p 1 19 ]
+[v doReval@evNum evNum `uc  1 p 1 42 ]
 "714
-[v doReval@enNum enNum `uc  1 p 1 22 ]
+[v doReval@enNum enNum `uc  1 p 1 45 ]
 "750
 } 0
 "1270
@@ -4749,38 +4749,38 @@ FLASH_NVM_TYPE 1
 {
 [v evtIdxToTableIndex@evtIdx evtIdx `uc  1 p 1 wreg ]
 [v evtIdxToTableIndex@evtIdx evtIdx `uc  1 p 1 wreg ]
-[v evtIdxToTableIndex@evtIdx evtIdx `uc  1 p 1 24 ]
+[v evtIdxToTableIndex@evtIdx evtIdx `uc  1 p 1 0 ]
 "1272
 } 0
 "780
 [v _doReqev doReqev `(v  1 s 1 doReqev ]
 {
 "781
-[v doReqev@evVal evVal `s  1 a 2 31 ]
+[v doReqev@evVal evVal `s  1 a 2 49 ]
 "783
-[v doReqev@tableIndex tableIndex `uc  1 a 1 33 ]
+[v doReqev@tableIndex tableIndex `uc  1 a 1 51 ]
 "780
-[v doReqev@nodeNumber nodeNumber `us  1 p 2 25 ]
-[v doReqev@eventNumber eventNumber `us  1 p 2 27 ]
-[v doReqev@evNum evNum `uc  1 p 1 29 ]
+[v doReqev@nodeNumber nodeNumber `us  1 p 2 43 ]
+[v doReqev@eventNumber eventNumber `us  1 p 2 45 ]
+[v doReqev@evNum evNum `uc  1 p 1 47 ]
 "824
 } 0
 "565
 [v _doNnevn doNnevn `(v  1 s 1 doNnevn ]
 {
-[s S6895 . 1 `uc 1 eVsUsed 1 0 :4:0 
+[s S6901 . 1 `uc 1 eVsUsed 1 0 :4:0 
 `uc 1 continued 1 0 :1:4 
 `uc 1 continuation 1 0 :1:5 
 `uc 1 forceOwnNN 1 0 :1:6 
 `uc 1 freeEntry 1 0 :1:7 
 ]
 "570
-[u S6901 . 1 `S6895 1 . 1 0 `uc 1 asByte 1 0 ]
-[v doNnevn@f f `S6901  1 a 1 21 ]
+[u S6907 . 1 `S6901 1 . 1 0 `uc 1 asByte 1 0 ]
+[v doNnevn@f f `S6907  1 a 1 44 ]
 "568
-[v doNnevn@i i `uc  1 a 1 23 ]
+[v doNnevn@i i `uc  1 a 1 46 ]
 "567
-[v doNnevn@count count `uc  1 a 1 22 ]
+[v doNnevn@count count `uc  1 a 1 45 ]
 "577
 } 0
 "655
@@ -4797,52 +4797,52 @@ FLASH_NVM_TYPE 1
 [v _doEvuln doEvuln `(v  1 s 1 doEvuln ]
 {
 "758
-[v doEvuln@result result `uc  1 a 1 36 ]
+[v doEvuln@result result `uc  1 a 1 56 ]
 "757
-[v doEvuln@nodeNumber nodeNumber `us  1 p 2 32 ]
-[v doEvuln@eventNumber eventNumber `us  1 p 2 34 ]
+[v doEvuln@nodeNumber nodeNumber `us  1 p 2 52 ]
+[v doEvuln@eventNumber eventNumber `us  1 p 2 54 ]
 "772
 } 0
 "863
 [v _removeEvent removeEvent `(uc  1 e 1 0 ]
 {
 "865
-[v removeEvent@tableIndex tableIndex `uc  1 a 1 31 ]
+[v removeEvent@tableIndex tableIndex `uc  1 a 1 51 ]
 "863
-[v removeEvent@nodeNumber nodeNumber `us  1 p 2 27 ]
-[v removeEvent@eventNumber eventNumber `us  1 p 2 29 ]
+[v removeEvent@nodeNumber nodeNumber `us  1 p 2 47 ]
+[v removeEvent@eventNumber eventNumber `us  1 p 2 49 ]
 "869
 } 0
 "672
 [v _doEvlrn doEvlrn `(v  1 s 1 doEvlrn ]
 {
 "673
-[v doEvlrn@error error `uc  1 a 1 82 ]
+[v doEvlrn@error error `uc  1 a 1 102 ]
 "672
-[v doEvlrn@nodeNumber nodeNumber `us  1 p 2 76 ]
-[v doEvlrn@eventNumber eventNumber `us  1 p 2 78 ]
-[v doEvlrn@evNum evNum `uc  1 p 1 80 ]
-[v doEvlrn@evVal evVal `uc  1 p 1 81 ]
+[v doEvlrn@nodeNumber nodeNumber `us  1 p 2 96 ]
+[v doEvlrn@eventNumber eventNumber `us  1 p 2 98 ]
+[v doEvlrn@evNum evNum `uc  1 p 1 100 ]
+[v doEvlrn@evVal evVal `uc  1 p 1 101 ]
 "702
 } 0
 "205 C:\Users\ianwh\github\Universal-VLCB/universalEvents.c
 [v _APP_addEvent APP_addEvent `(uc  1 e 1 0 ]
 {
 "211
-[v APP_addEvent@tableIndex tableIndex `uc  1 a 1 75 ]
+[v APP_addEvent@tableIndex tableIndex `uc  1 a 1 95 ]
 "205
-[v APP_addEvent@nodeNumber nodeNumber `us  1 p 2 68 ]
-[v APP_addEvent@eventNumber eventNumber `us  1 p 2 70 ]
-[v APP_addEvent@evNum evNum `uc  1 p 1 72 ]
-[v APP_addEvent@evVal evVal `uc  1 p 1 73 ]
-[v APP_addEvent@forceOwnNN forceOwnNN `E23309  1 p 1 74 ]
+[v APP_addEvent@nodeNumber nodeNumber `us  1 p 2 88 ]
+[v APP_addEvent@eventNumber eventNumber `us  1 p 2 90 ]
+[v APP_addEvent@evNum evNum `uc  1 p 1 92 ]
+[v APP_addEvent@evVal evVal `uc  1 p 1 93 ]
+[v APP_addEvent@forceOwnNN forceOwnNN `E23309  1 p 1 94 ]
 "224
 } 0
 "116 C:\Users\ianwh\github/VLCBlib_PIC/timedResponse.c
 [v _pollTimedResponse pollTimedResponse `(v  1 e 1 0 ]
 {
 "117
-[v pollTimedResponse@result result `E23468  1 a 1 51 ]
+[v pollTimedResponse@result result `E23468  1 a 1 74 ]
 "154
 } 0
 "832 C:\Users\ianwh\github/VLCBlib_PIC/event_teach_large.c
@@ -4852,19 +4852,19 @@ FLASH_NVM_TYPE 1
 [s S198 . 2 `uc 1 lo 1 0 `uc 1 hi 1 1 ]
 "833
 [u S1037 Word 2 `S198 1 bytes 2 0 `us 1 word 2 0 ]
-[v reqevCallback@nodeNumber nodeNumber `S1037  1 a 2 46 ]
+[v reqevCallback@nodeNumber nodeNumber `S1037  1 a 2 69 ]
 "836
-[v reqevCallback@ev ev `s  1 a 2 44 ]
+[v reqevCallback@ev ev `s  1 a 2 67 ]
 "833
-[v reqevCallback@eventNumber eventNumber `S1037  1 a 2 42 ]
+[v reqevCallback@eventNumber eventNumber `S1037  1 a 2 65 ]
 "835
-[v reqevCallback@nEv nEv `uc  1 a 1 41 ]
+[v reqevCallback@nEv nEv `uc  1 a 1 64 ]
 "832
 [v reqevCallback@tableIndex tableIndex `uc  1 p 1 wreg ]
-[v reqevCallback@serviceIndex serviceIndex `uc  1 p 1 34 ]
-[v reqevCallback@step step `uc  1 p 1 35 ]
+[v reqevCallback@serviceIndex serviceIndex `uc  1 p 1 57 ]
+[v reqevCallback@step step `uc  1 p 1 58 ]
 "835
-[v reqevCallback@tableIndex tableIndex `uc  1 p 1 48 ]
+[v reqevCallback@tableIndex tableIndex `uc  1 p 1 71 ]
 "853
 } 0
 "595
@@ -4873,25 +4873,25 @@ FLASH_NVM_TYPE 1
 [s S198 . 2 `uc 1 lo 1 0 `uc 1 hi 1 1 ]
 "596
 [u S1037 Word 2 `S198 1 bytes 2 0 `us 1 word 2 0 ]
-[v nerdCallback@eventNumber eventNumber `S1037  1 a 2 38 ]
-[v nerdCallback@nodeNumber nodeNumber `S1037  1 a 2 36 ]
+[v nerdCallback@eventNumber eventNumber `S1037  1 a 2 61 ]
+[v nerdCallback@nodeNumber nodeNumber `S1037  1 a 2 59 ]
 "595
-[v nerdCallback@step step `uc  1 p 1 35 ]
+[v nerdCallback@step step `uc  1 p 1 58 ]
 "608
 } 0
 "369 C:\Users\ianwh\github/VLCBlib_PIC/nv.c
 [v _nvTRnvrdCallback nvTRnvrdCallback `(E23492  1 e 1 0 ]
 {
 "370
-[v nvTRnvrdCallback@valueOrError valueOrError `s  1 a 2 36 ]
+[v nvTRnvrdCallback@valueOrError valueOrError `s  1 a 2 59 ]
 "369
-[v nvTRnvrdCallback@step step `uc  1 p 1 35 ]
+[v nvTRnvrdCallback@step step `uc  1 p 1 58 ]
 "383
 } 0
 "901 C:\Users\ianwh\github/VLCBlib_PIC/mns.c
 [v _mnsTRserviceDiscoveryCallback mnsTRserviceDiscoveryCallback `(E23475  1 e 1 0 ]
 {
-[v mnsTRserviceDiscoveryCallback@step step `uc  1 p 1 35 ]
+[v mnsTRserviceDiscoveryCallback@step step `uc  1 p 1 58 ]
 "909
 } 0
 "920
@@ -4900,41 +4900,41 @@ FLASH_NVM_TYPE 1
 [s S198 . 2 `uc 1 lo 1 0 `uc 1 hi 1 1 ]
 "925
 [u S201 DiagnosticVal 2 `us 1 asUint 2 0 `s 1 asInt 2 0 `S198 1 asBytes 2 0 ]
-[v mnsTRallDiagnosticsCallback@d d `*.39S201  1 a 2 38 ]
+[v mnsTRallDiagnosticsCallback@d d `*.39S201  1 a 2 61 ]
 "920
-[v mnsTRallDiagnosticsCallback@serviceIndex serviceIndex `uc  1 p 1 34 ]
-[v mnsTRallDiagnosticsCallback@step step `uc  1 p 1 35 ]
+[v mnsTRallDiagnosticsCallback@serviceIndex serviceIndex `uc  1 p 1 57 ]
+[v mnsTRallDiagnosticsCallback@step step `uc  1 p 1 58 ]
 "933
 } 0
 "943
 [v _mnsTRrqnpnCallback mnsTRrqnpnCallback `(E23475  1 e 1 0 ]
 {
-[v mnsTRrqnpnCallback@step step `uc  1 p 1 35 ]
+[v mnsTRrqnpnCallback@step step `uc  1 p 1 58 ]
 "949
 } 0
 "413 C:\Users\ianwh\github\Universal-VLCB/universalEvents.c
-[v _sodTRCallback sodTRCallback `(E23562  1 e 1 0 ]
+[v _sodTRCallback sodTRCallback `(E23574  1 e 1 0 ]
 {
 "414
-[v sodTRCallback@io io `uc  1 a 1 46 ]
+[v sodTRCallback@io io `uc  1 a 1 69 ]
 "421
-[v sodTRCallback@flags flags `uc  1 a 1 45 ]
+[v sodTRCallback@flags flags `uc  1 a 1 68 ]
 "419
-[v sodTRCallback@event_inverted event_inverted `E23309  1 a 1 44 ]
+[v sodTRCallback@event_inverted event_inverted `E23309  1 a 1 67 ]
 "422
-[v sodTRCallback@value value `E23329  1 a 1 43 ]
+[v sodTRCallback@value value `E23329  1 a 1 66 ]
 "416
-[v sodTRCallback@disable_off disable_off `E23309  1 a 1 42 ]
+[v sodTRCallback@disable_off disable_off `E23309  1 a 1 65 ]
 "415
-[v sodTRCallback@happeningIndex happeningIndex `uc  1 a 1 41 ]
+[v sodTRCallback@happeningIndex happeningIndex `uc  1 a 1 64 ]
 "418
-[v sodTRCallback@send_off_ok send_off_ok `E23309  1 a 1 38 ]
+[v sodTRCallback@send_off_ok send_off_ok `E23309  1 a 1 61 ]
 "417
-[v sodTRCallback@send_on_ok send_on_ok `E23309  1 a 1 37 ]
+[v sodTRCallback@send_on_ok send_on_ok `E23309  1 a 1 60 ]
 "420
-[v sodTRCallback@disable_SOD_response disable_SOD_response `E23309  1 a 1 36 ]
+[v sodTRCallback@disable_SOD_response disable_SOD_response `E23309  1 a 1 59 ]
 "413
-[v sodTRCallback@step step `uc  1 p 1 35 ]
+[v sodTRCallback@step step `uc  1 p 1 58 ]
 "470
 } 0
 "448 C:\Users\ianwh\github\Universal-VLCB/main.c
@@ -4942,36 +4942,36 @@ FLASH_NVM_TYPE 1
 {
 [v APP_GetEventState@h h `uc  1 p 1 wreg ]
 "450
-[v APP_GetEventState@happeningIndex happeningIndex `uc  1 a 1 46 ]
+[v APP_GetEventState@happeningIndex happeningIndex `uc  1 a 1 22 ]
 "451
-[v APP_GetEventState@disable_off disable_off `E23258  1 a 1 44 ]
+[v APP_GetEventState@disable_off disable_off `E23258  1 a 1 20 ]
 "449
-[v APP_GetEventState@flags flags `uc  1 a 1 43 ]
+[v APP_GetEventState@flags flags `uc  1 a 1 19 ]
 "448
 [v APP_GetEventState@h h `uc  1 p 1 wreg ]
 "453
-[v APP_GetEventState@h h `uc  1 p 1 45 ]
+[v APP_GetEventState@h h `uc  1 p 1 21 ]
 "543
 } 0
 "1161 C:\Users\ianwh\github/VLCBlib_PIC/event_teach_large.c
 [v _numEv numEv `(uc  1 e 1 0 ]
 {
 [v numEv@tableIndex tableIndex `uc  1 p 1 wreg ]
-[s S6895 . 1 `uc 1 eVsUsed 1 0 :4:0 
+[s S6901 . 1 `uc 1 eVsUsed 1 0 :4:0 
 `uc 1 continued 1 0 :1:4 
 `uc 1 continuation 1 0 :1:5 
 `uc 1 forceOwnNN 1 0 :1:6 
 `uc 1 freeEntry 1 0 :1:7 
 ]
 "1162
-[u S6901 . 1 `S6895 1 . 1 0 `uc 1 asByte 1 0 ]
-[v numEv@f f `S6901  1 a 1 1 ]
+[u S6907 . 1 `S6901 1 . 1 0 `uc 1 asByte 1 0 ]
+[v numEv@f f `S6907  1 a 1 23 ]
 "1163
-[v numEv@num num `uc  1 a 1 0 ]
+[v numEv@num num `uc  1 a 1 22 ]
 "1161
 [v numEv@tableIndex tableIndex `uc  1 p 1 wreg ]
 "1163
-[v numEv@tableIndex tableIndex `uc  1 p 1 2 ]
+[v numEv@tableIndex tableIndex `uc  1 p 1 24 ]
 "1179
 } 0
 "1280
@@ -4979,7 +4979,7 @@ FLASH_NVM_TYPE 1
 {
 [v tableIndexToEvtIdx@tableIndex tableIndex `uc  1 p 1 wreg ]
 [v tableIndexToEvtIdx@tableIndex tableIndex `uc  1 p 1 wreg ]
-[v tableIndexToEvtIdx@tableIndex tableIndex `uc  1 p 1 24 ]
+[v tableIndexToEvtIdx@tableIndex tableIndex `uc  1 p 1 0 ]
 "1282
 } 0
 "218 C:\Users\ianwh\github/VLCBlib_PIC/nv.c
@@ -4987,12 +4987,12 @@ FLASH_NVM_TYPE 1
 {
 [v setNV@index index `uc  1 p 1 wreg ]
 "219
-[v setNV@oldValue oldValue `uc  1 a 1 90 ]
+[v setNV@oldValue oldValue `uc  1 a 1 110 ]
 "218
 [v setNV@index index `uc  1 p 1 wreg ]
-[v setNV@value value `uc  1 p 1 87 ]
+[v setNV@value value `uc  1 p 1 107 ]
 "221
-[v setNV@index index `uc  1 p 1 91 ]
+[v setNV@index index `uc  1 p 1 111 ]
 "233
 } 0
 "99 C:\Users\ianwh\github\Universal-VLCB/universalNv.c
@@ -5000,30 +5000,30 @@ FLASH_NVM_TYPE 1
 {
 [v APP_nvValueChanged@index index `uc  1 p 1 wreg ]
 "101
-[v APP_nvValueChanged@io io `uc  1 a 1 86 ]
+[v APP_nvValueChanged@io io `uc  1 a 1 106 ]
 "99
 [v APP_nvValueChanged@index index `uc  1 p 1 wreg ]
-[v APP_nvValueChanged@value value `uc  1 p 1 78 ]
-[v APP_nvValueChanged@oldValue oldValue `uc  1 p 1 79 ]
+[v APP_nvValueChanged@value value `uc  1 p 1 98 ]
+[v APP_nvValueChanged@oldValue oldValue `uc  1 p 1 99 ]
 "103
-[v APP_nvValueChanged@index index `uc  1 p 1 85 ]
+[v APP_nvValueChanged@index index `uc  1 p 1 105 ]
 "288
 } 0
-"911 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"912 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _setTimedResponseDelay setTimedResponseDelay `(v  1 e 1 0 ]
 {
 [v setTimedResponseDelay@delay delay `uc  1 p 1 wreg ]
 [v setTimedResponseDelay@delay delay `uc  1 p 1 wreg ]
-[v setTimedResponseDelay@delay delay `uc  1 p 1 24 ]
-"913
+[v setTimedResponseDelay@delay delay `uc  1 p 1 0 ]
+"914
 } 0
 "702 C:\Users\ianwh\github\Universal-VLCB/servo.c
 [v _setServoPosition setServoPosition `(v  1 e 1 0 ]
 {
 [v setServoPosition@io io `uc  1 p 1 wreg ]
 [v setServoPosition@io io `uc  1 p 1 wreg ]
-[v setServoPosition@pos pos `uc  1 p 1 36 ]
-[v setServoPosition@io io `uc  1 p 1 37 ]
+[v setServoPosition@pos pos `uc  1 p 1 12 ]
+[v setServoPosition@io io `uc  1 p 1 13 ]
 "705
 } 0
 "295 C:\Users\ianwh\github\Universal-VLCB/universalNv.c
@@ -5031,17 +5031,17 @@ FLASH_NVM_TYPE 1
 {
 [v APP_nvValidate@index index `uc  1 p 1 wreg ]
 [v APP_nvValidate@index index `uc  1 p 1 wreg ]
-[v APP_nvValidate@value value `uc  1 p 1 36 ]
+[v APP_nvValidate@value value `uc  1 p 1 12 ]
 "297
-[v APP_nvValidate@index index `uc  1 p 1 37 ]
-"338
+[v APP_nvValidate@index index `uc  1 p 1 13 ]
+"341
 } 0
 "194 C:\Users\ianwh\github/VLCBlib_PIC/event_producer_happening.c
 [v _producerEsdData producerEsdData `(uc  1 s 1 producerEsdData ]
 {
 [v producerEsdData@index index `uc  1 p 1 wreg ]
 [v producerEsdData@index index `uc  1 p 1 wreg ]
-[v producerEsdData@index index `uc  1 p 1 24 ]
+[v producerEsdData@index index `uc  1 p 1 0 ]
 "203
 } 0
 "354 C:\Users\ianwh\github/VLCBlib_PIC/nv.c
@@ -5049,7 +5049,7 @@ FLASH_NVM_TYPE 1
 {
 [v nvGetESDdata@id id `uc  1 p 1 wreg ]
 [v nvGetESDdata@id id `uc  1 p 1 wreg ]
-[v nvGetESDdata@id id `uc  1 p 1 24 ]
+[v nvGetESDdata@id id `uc  1 p 1 0 ]
 "359
 } 0
 "468 C:\Users\ianwh\github/VLCBlib_PIC/can18_can_2.c
@@ -5057,7 +5057,7 @@ FLASH_NVM_TYPE 1
 {
 [v canEsdData@id id `uc  1 p 1 wreg ]
 [v canEsdData@id id `uc  1 p 1 wreg ]
-[v canEsdData@id id `uc  1 p 1 24 ]
+[v canEsdData@id id `uc  1 p 1 0 ]
 "475
 } 0
 "262 C:\Users\ianwh\github/VLCBlib_PIC/boot.c
@@ -5065,23 +5065,23 @@ FLASH_NVM_TYPE 1
 {
 [v bootEsdData@id id `uc  1 p 1 wreg ]
 [v bootEsdData@id id `uc  1 p 1 wreg ]
-[v bootEsdData@id id `uc  1 p 1 24 ]
+[v bootEsdData@id id `uc  1 p 1 0 ]
 "273
 } 0
-"402 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
+"405 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
 [v _consumer2QEsdData consumer2QEsdData `(uc  1 s 1 consumer2QEsdData ]
 {
 [v consumer2QEsdData@index index `uc  1 p 1 wreg ]
 [v consumer2QEsdData@index index `uc  1 p 1 wreg ]
-[v consumer2QEsdData@index index `uc  1 p 1 24 ]
-"411
+[v consumer2QEsdData@index index `uc  1 p 1 0 ]
+"414
 } 0
 "519 C:\Users\ianwh\github/VLCBlib_PIC/event_teach_large.c
 [v _teachGetESDdata teachGetESDdata `(uc  1 s 1 teachGetESDdata ]
 {
 [v teachGetESDdata@id id `uc  1 p 1 wreg ]
 [v teachGetESDdata@id id `uc  1 p 1 wreg ]
-[v teachGetESDdata@id id `uc  1 p 1 24 ]
+[v teachGetESDdata@id id `uc  1 p 1 0 ]
 "525
 } 0
 "147 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
@@ -5093,7 +5093,7 @@ FLASH_NVM_TYPE 1
 {
 [v producerGetDiagnostic@index index `uc  1 p 1 wreg ]
 [v producerGetDiagnostic@index index `uc  1 p 1 wreg ]
-[v producerGetDiagnostic@index index `uc  1 p 1 33 ]
+[v producerGetDiagnostic@index index `uc  1 p 1 9 ]
 "185
 } 0
 "147 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
@@ -5105,7 +5105,7 @@ FLASH_NVM_TYPE 1
 {
 [v nvGetDiagnostic@index index `uc  1 p 1 wreg ]
 [v nvGetDiagnostic@index index `uc  1 p 1 wreg ]
-[v nvGetDiagnostic@index index `uc  1 p 1 33 ]
+[v nvGetDiagnostic@index index `uc  1 p 1 9 ]
 "155
 } 0
 "147 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
@@ -5117,7 +5117,7 @@ FLASH_NVM_TYPE 1
 {
 [v mnsGetDiagnostic@index index `uc  1 p 1 wreg ]
 [v mnsGetDiagnostic@index index `uc  1 p 1 wreg ]
-[v mnsGetDiagnostic@index index `uc  1 p 1 33 ]
+[v mnsGetDiagnostic@index index `uc  1 p 1 9 ]
 "812
 } 0
 "147 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
@@ -5130,20 +5130,20 @@ FLASH_NVM_TYPE 1
 [v canGetDiagnostic@index index `uc  1 p 1 wreg ]
 [v canGetDiagnostic@index index `uc  1 p 1 wreg ]
 "503
-[v canGetDiagnostic@index index `uc  1 p 1 34 ]
+[v canGetDiagnostic@index index `uc  1 p 1 10 ]
 "529
 } 0
 "147 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
 "150
 [s S198 . 2 `uc 1 lo 1 0 `uc 1 hi 1 1 ]
-"388 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
+"391 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
 [u S201 DiagnosticVal 2 `us 1 asUint 2 0 `s 1 asInt 2 0 `S198 1 asBytes 2 0 ]
 [v _consumer2QGetDiagnostic consumer2QGetDiagnostic `(*.39S201  1 s 3 consumer2QGetDiagnostic ]
 {
 [v consumer2QGetDiagnostic@index index `uc  1 p 1 wreg ]
 [v consumer2QGetDiagnostic@index index `uc  1 p 1 wreg ]
-[v consumer2QGetDiagnostic@index index `uc  1 p 1 33 ]
-"393
+[v consumer2QGetDiagnostic@index index `uc  1 p 1 9 ]
+"396
 } 0
 "147 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
 "150
@@ -5154,47 +5154,47 @@ FLASH_NVM_TYPE 1
 {
 [v teachGetDiagnostic@index index `uc  1 p 1 wreg ]
 [v teachGetDiagnostic@index index `uc  1 p 1 wreg ]
-[v teachGetDiagnostic@index index `uc  1 p 1 33 ]
+[v teachGetDiagnostic@index index `uc  1 p 1 9 ]
 "539
 } 0
-"1207 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"1208 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _sendMessage6 sendMessage6 `(v  1 e 1 0 ]
 {
 [v sendMessage6@opc opc `E22929  1 p 1 wreg ]
 [v sendMessage6@opc opc `E22929  1 p 1 wreg ]
-[v sendMessage6@data1 data1 `uc  1 p 1 14 ]
-[v sendMessage6@data2 data2 `uc  1 p 1 15 ]
-[v sendMessage6@data3 data3 `uc  1 p 1 16 ]
-[v sendMessage6@data4 data4 `uc  1 p 1 17 ]
-[v sendMessage6@data5 data5 `uc  1 p 1 18 ]
-[v sendMessage6@data6 data6 `uc  1 p 1 19 ]
-[v sendMessage6@opc opc `E22929  1 p 1 46 ]
-"1209
+[v sendMessage6@data1 data1 `uc  1 p 1 36 ]
+[v sendMessage6@data2 data2 `uc  1 p 1 37 ]
+[v sendMessage6@data3 data3 `uc  1 p 1 38 ]
+[v sendMessage6@data4 data4 `uc  1 p 1 39 ]
+[v sendMessage6@data5 data5 `uc  1 p 1 40 ]
+[v sendMessage6@data6 data6 `uc  1 p 1 41 ]
+[v sendMessage6@opc opc `E22929  1 p 1 42 ]
+"1210
 } 0
-"1168
+"1169
 [v _sendMessage3 sendMessage3 `(v  1 e 1 0 ]
 {
 [v sendMessage3@opc opc `E22929  1 p 1 wreg ]
 [v sendMessage3@opc opc `E22929  1 p 1 wreg ]
-[v sendMessage3@data1 data1 `uc  1 p 1 14 ]
-[v sendMessage3@data2 data2 `uc  1 p 1 15 ]
-[v sendMessage3@data3 data3 `uc  1 p 1 16 ]
-[v sendMessage3@opc opc `E22929  1 p 1 46 ]
-"1170
+[v sendMessage3@data1 data1 `uc  1 p 1 36 ]
+[v sendMessage3@data2 data2 `uc  1 p 1 37 ]
+[v sendMessage3@data3 data3 `uc  1 p 1 38 ]
+[v sendMessage3@opc opc `E22929  1 p 1 39 ]
+"1171
 } 0
 "838 C:\Users\ianwh\github/VLCBlib_PIC/mns.c
 [v _getParameter getParameter `(uc  1 s 1 getParameter ]
 {
 [v getParameter@idx idx `uc  1 p 1 wreg ]
 [v getParameter@idx idx `uc  1 p 1 wreg ]
-[v getParameter@idx idx `uc  1 p 1 29 ]
+[v getParameter@idx idx `uc  1 p 1 5 ]
 "891
 } 0
 "609
 [v _getParameterFlags getParameterFlags `(uc  1 s 1 getParameterFlags ]
 {
 "610
-[v getParameterFlags@flags flags `uc  1 a 1 28 ]
+[v getParameterFlags@flags flags `uc  1 a 1 4 ]
 "632
 } 0
 "675 C:\Users\ianwh\github/VLCBlib_PIC/can18_can_2.c
@@ -5203,12 +5203,12 @@ FLASH_NVM_TYPE 1
 "679
 } 0
 "443
-[v _canPoll canPoll `(v  1 s 1 canPoll ]
+[v _canPoll canPoll `R(v  1 s 1 canPoll ]
 {
 "460
 } 0
 "650 C:\Users\ianwh\github/VLCBlib_PIC/mns.c
-[v _mnsPoll mnsPoll `(v  1 s 1 mnsPoll ]
+[v _mnsPoll mnsPoll `RR(v  1 s 1 mnsPoll ]
 {
 "779
 } 0
@@ -5217,79 +5217,79 @@ FLASH_NVM_TYPE 1
 {
 "831
 } 0
-"1157 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"1158 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _sendMessage2 sendMessage2 `(v  1 e 1 0 ]
 {
 [v sendMessage2@opc opc `E22929  1 p 1 wreg ]
 [v sendMessage2@opc opc `E22929  1 p 1 wreg ]
-[v sendMessage2@data1 data1 `uc  1 p 1 14 ]
-[v sendMessage2@data2 data2 `uc  1 p 1 15 ]
-[v sendMessage2@opc opc `E22929  1 p 1 46 ]
-"1159
+[v sendMessage2@data1 data1 `uc  1 p 1 36 ]
+[v sendMessage2@data2 data2 `uc  1 p 1 37 ]
+[v sendMessage2@opc opc `E22929  1 p 1 38 ]
+"1160
 } 0
-"564 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
+"623 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
 [v _setNormalActions setNormalActions `(v  1 e 1 0 ]
 {
-"566
+"625
 } 0
-"557
+"616
 [v _setExpeditedActions setExpeditedActions `(v  1 e 1 0 ]
 {
-"559
+"618
 } 0
-"438
+"441
 [v _pushTwoAction pushTwoAction `(E23308  1 e 1 0 ]
 {
 [v pushTwoAction@a a `uc  1 p 1 wreg ]
 [v pushTwoAction@a a `uc  1 p 1 wreg ]
-[v pushTwoAction@a a `uc  1 p 1 24 ]
-"451
+[v pushTwoAction@a a `uc  1 p 1 0 ]
+"454
 } 0
-"420
+"423
 [v _isConsumedEvent isConsumedEvent `(uc  1 e 1 0 ]
 {
 [v isConsumedEvent@eventIndex eventIndex `uc  1 p 1 wreg ]
-"422
-[v isConsumedEvent@i i `uc  1 a 1 12 ]
-"421
-[v isConsumedEvent@ev ev `uc  1 a 1 11 ]
-"420
-[v isConsumedEvent@eventIndex eventIndex `uc  1 p 1 wreg ]
+"425
+[v isConsumedEvent@i i `uc  1 a 1 34 ]
 "424
-[v isConsumedEvent@eventIndex eventIndex `uc  1 p 1 10 ]
-"431
+[v isConsumedEvent@ev ev `uc  1 a 1 33 ]
+"423
+[v isConsumedEvent@eventIndex eventIndex `uc  1 p 1 wreg ]
+"427
+[v isConsumedEvent@eventIndex eventIndex `uc  1 p 1 32 ]
+"434
 } 0
-"607
+"666
 [v _consumerEventCheckLen consumerEventCheckLen `(E23341  1 s 1 consumerEventCheckLen ]
 {
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
-[v consumerEventCheckLen@m m `*.39S188  1 p 2 24 ]
-[v consumerEventCheckLen@needed needed `uc  1 p 1 26 ]
-"609
+[v consumerEventCheckLen@m m `*.39S188  1 p 2 47 ]
+[v consumerEventCheckLen@needed needed `uc  1 p 1 49 ]
+"668
 } 0
-"1108 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"1109 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _checkLen checkLen `(E23341  1 e 1 0 ]
 {
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
-[v checkLen@m m `*.39S188  1 p 2 19 ]
-[v checkLen@needed needed `uc  1 p 1 21 ]
-[v checkLen@service service `uc  1 p 1 22 ]
-"1120
+[v checkLen@m m `*.39S188  1 p 2 42 ]
+[v checkLen@needed needed `uc  1 p 1 44 ]
+[v checkLen@service service `uc  1 p 1 45 ]
+"1121
 } 0
 "704 C:\Users\ianwh\github/VLCBlib_PIC/can18_can_2.c
 [v _canReceiveMessage canReceiveMessage `(E23615  1 s 1 canReceiveMessage ]
 {
 "707
-[v canReceiveMessage@rxFifoObj rxFifoObj `*.39uc  1 a 2 5 ]
+[v canReceiveMessage@rxFifoObj rxFifoObj `*.39uc  1 a 2 23 ]
 "709
-[v canReceiveMessage@temp temp `us  1 a 2 3 ]
+[v canReceiveMessage@temp temp `us  1 a 2 21 ]
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
 "705
-[v canReceiveMessage@mp mp `*.39S188  1 a 2 1 ]
+[v canReceiveMessage@mp mp `*.39S188  1 a 2 19 ]
 "706
-[v canReceiveMessage@incomingCanId incomingCanId `uc  1 a 1 0 ]
+[v canReceiveMessage@incomingCanId incomingCanId `uc  1 a 1 18 ]
 "704
-[v canReceiveMessage@m m `*.39S188  1 p 2 39 ]
+[v canReceiveMessage@m m `*.39S188  1 p 2 15 ]
 "762
 } 0
 "110 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
@@ -5298,25 +5298,25 @@ FLASH_NVM_TYPE 1
 [v _pop pop `(*.39S188  1 e 3 0 ]
 {
 "97
-[v pop@ret ret `*.39S188  1 a 2 32 ]
+[v pop@ret ret `*.39S188  1 a 2 8 ]
 "96
 [s S3277 MessageQueue 5 `*.39S188 1 messages 2 0 `uc 1 readIndex 1 2 `uc 1 writeIndex 1 3 `uc 1 size 1 4 ]
-[v pop@q q `*.39S3277  1 p 2 24 ]
+[v pop@q q `*.39S3277  1 p 2 0 ]
 "104
 } 0
 "4 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\memcpy.c
 [v _memcpy memcpy `(*.39v  1 e 3 0 ]
 {
 "8
-[v memcpy@s s `*.39Cuc  1 a 2 33 ]
+[v memcpy@s s `*.39Cuc  1 a 2 9 ]
 "7
-[v memcpy@d d `*.39uc  1 a 2 31 ]
+[v memcpy@d d `*.39uc  1 a 2 7 ]
 "9
-[v memcpy@tmp tmp `uc  1 a 1 30 ]
+[v memcpy@tmp tmp `uc  1 a 1 6 ]
 "4
-[v memcpy@d1 d1 `*.39v  1 p 2 24 ]
-[v memcpy@s1 s1 `*.39Cv  1 p 2 26 ]
-[v memcpy@n n `ui  1 p 2 28 ]
+[v memcpy@d1 d1 `*.39v  1 p 2 0 ]
+[v memcpy@s1 s1 `*.39Cv  1 p 2 2 ]
+[v memcpy@n n `ui  1 p 2 4 ]
 "18
 } 0
 "804 C:\Users\ianwh\github/VLCBlib_PIC/can18_can_2.c
@@ -5324,29 +5324,29 @@ FLASH_NVM_TYPE 1
 {
 [v handleSelfEnumeration@receivedCanId receivedCanId `uc  1 p 1 wreg ]
 [v handleSelfEnumeration@receivedCanId receivedCanId `uc  1 p 1 wreg ]
-[v handleSelfEnumeration@receivedCanId receivedCanId `uc  1 p 1 38 ]
+[v handleSelfEnumeration@receivedCanId receivedCanId `uc  1 p 1 14 ]
 "825
 } 0
-"1193 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"1194 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _sendMessage5 sendMessage5 `(v  1 e 1 0 ]
 {
 [v sendMessage5@opc opc `E22929  1 p 1 wreg ]
 [v sendMessage5@opc opc `E22929  1 p 1 wreg ]
-[v sendMessage5@data1 data1 `uc  1 p 1 14 ]
-[v sendMessage5@data2 data2 `uc  1 p 1 15 ]
-[v sendMessage5@data3 data3 `uc  1 p 1 16 ]
-[v sendMessage5@data4 data4 `uc  1 p 1 17 ]
-[v sendMessage5@data5 data5 `uc  1 p 1 18 ]
-[v sendMessage5@opc opc `E22929  1 p 1 46 ]
-"1195
+[v sendMessage5@data1 data1 `uc  1 p 1 36 ]
+[v sendMessage5@data2 data2 `uc  1 p 1 37 ]
+[v sendMessage5@data3 data3 `uc  1 p 1 38 ]
+[v sendMessage5@data4 data4 `uc  1 p 1 39 ]
+[v sendMessage5@data5 data5 `uc  1 p 1 40 ]
+[v sendMessage5@opc opc `E22929  1 p 1 41 ]
+"1196
 } 0
 "832 C:\Users\ianwh\github/VLCBlib_PIC/can18_can_2.c
 [v _processEnumeration processEnumeration `(v  1 s 1 processEnumeration ]
 {
 "833
-[v processEnumeration@i i `uc  1 a 1 6 ]
-[v processEnumeration@newCanId newCanId `uc  1 a 1 5 ]
-[v processEnumeration@enumResult enumResult `uc  1 a 1 4 ]
+[v processEnumeration@i i `uc  1 a 1 27 ]
+[v processEnumeration@newCanId newCanId `uc  1 a 1 26 ]
+[v processEnumeration@enumResult enumResult `uc  1 a 1 25 ]
 "893
 } 0
 "900
@@ -5354,28 +5354,28 @@ FLASH_NVM_TYPE 1
 {
 [v setNewCanId@newCanId newCanId `uc  1 p 1 wreg ]
 [v setNewCanId@newCanId newCanId `uc  1 p 1 wreg ]
-[v setNewCanId@newCanId newCanId `uc  1 p 1 44 ]
+[v setNewCanId@newCanId newCanId `uc  1 p 1 20 ]
 "913
 } 0
 "389
 [v _prepareSelfEnumResponse prepareSelfEnumResponse `(v  1 s 1 prepareSelfEnumResponse ]
 {
 "390
-[v prepareSelfEnumResponse@txFifoObj txFifoObj `*.39uc  1 a 2 24 ]
+[v prepareSelfEnumResponse@txFifoObj txFifoObj `*.39uc  1 a 2 0 ]
 "402
 } 0
 "434 C:\Users\ianwh\github\Universal-VLCB/main.c
 [v _APP_preProcessMessage APP_preProcessMessage `(E23291  1 e 1 0 ]
 {
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
-[v APP_preProcessMessage@m m `*.39S188  1 p 2 24 ]
+[v APP_preProcessMessage@m m `*.39S188  1 p 2 0 ]
 "436
 } 0
 "441
 [v _APP_postProcessMessage APP_postProcessMessage `(E23291  1 e 1 0 ]
 {
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
-[v APP_postProcessMessage@m m `*.39S188  1 p 2 24 ]
+[v APP_postProcessMessage@m m `*.39S188  1 p 2 0 ]
 "443
 } 0
 "370
@@ -5387,7 +5387,7 @@ FLASH_NVM_TYPE 1
 [v _startServos startServos `(uc  1 e 1 0 ]
 {
 "187
-[v startServos@type type `uc  1 a 1 38 ]
+[v startServos@type type `uc  1 a 1 61 ]
 "205
 } 0
 "224
@@ -5395,10 +5395,10 @@ FLASH_NVM_TYPE 1
 {
 [v setupTimer3@io io `uc  1 p 1 wreg ]
 "225
-[v setupTimer3@ticks ticks `us  1 a 2 37 ]
+[v setupTimer3@ticks ticks `us  1 a 2 13 ]
 "224
 [v setupTimer3@io io `uc  1 p 1 wreg ]
-[v setupTimer3@io io `uc  1 p 1 39 ]
+[v setupTimer3@io io `uc  1 p 1 15 ]
 "235
 } 0
 "212
@@ -5406,23 +5406,23 @@ FLASH_NVM_TYPE 1
 {
 [v setupTimer1@io io `uc  1 p 1 wreg ]
 "213
-[v setupTimer1@ticks ticks `us  1 a 2 37 ]
+[v setupTimer1@ticks ticks `us  1 a 2 13 ]
 "212
 [v setupTimer1@io io `uc  1 p 1 wreg ]
-[v setupTimer1@io io `uc  1 p 1 39 ]
+[v setupTimer1@io io `uc  1 p 1 15 ]
 "223
 } 0
 "296
 [v _pollServos pollServos `(v  1 e 1 0 ]
 {
 "299
-[v pollServos@io io `uc  1 a 1 37 ]
+[v pollServos@io io `uc  1 a 1 60 ]
 "297
-[v pollServos@midway midway `uc  1 a 1 36 ]
+[v pollServos@midway midway `uc  1 a 1 59 ]
 "298
-[v pollServos@beforeMidway beforeMidway `E23258  1 a 1 35 ]
+[v pollServos@beforeMidway beforeMidway `E23258  1 a 1 58 ]
 "300
-[v pollServos@target target `uc  1 a 1 34 ]
+[v pollServos@target target `uc  1 a 1 57 ]
 "546
 } 0
 "89 C:\Users\ianwh\github\Universal-VLCB/bounce.c
@@ -5430,7 +5430,7 @@ FLASH_NVM_TYPE 1
 {
 [v initBounce@io io `uc  1 p 1 wreg ]
 [v initBounce@io io `uc  1 p 1 wreg ]
-[v initBounce@io io `uc  1 p 1 24 ]
+[v initBounce@io io `uc  1 p 1 0 ]
 "92
 } 0
 "161
@@ -5438,12 +5438,12 @@ FLASH_NVM_TYPE 1
 {
 [v bounceUp@io io `uc  1 p 1 wreg ]
 "163
-[v bounceUp@midway midway `uc  1 a 1 43 ]
+[v bounceUp@midway midway `uc  1 a 1 19 ]
 "162
-[v bounceUp@reversed reversed `E23258  1 a 1 42 ]
+[v bounceUp@reversed reversed `E23258  1 a 1 18 ]
 "161
 [v bounceUp@io io `uc  1 p 1 wreg ]
-[v bounceUp@io io `uc  1 p 1 44 ]
+[v bounceUp@io io `uc  1 p 1 20 ]
 "208
 } 0
 "103
@@ -5451,43 +5451,43 @@ FLASH_NVM_TYPE 1
 {
 [v bounceDown@io io `uc  1 p 1 wreg ]
 "107
-[v bounceDown@tmp tmp `i  1 a 2 44 ]
+[v bounceDown@tmp tmp `i  1 a 2 20 ]
 "106
-[v bounceDown@reversed reversed `E23258  1 a 1 43 ]
+[v bounceDown@reversed reversed `E23258  1 a 1 19 ]
 "103
 [v bounceDown@io io `uc  1 p 1 wreg ]
 "105
-[v bounceDown@io io `uc  1 p 1 46 ]
+[v bounceDown@io io `uc  1 p 1 22 ]
 "150
 } 0
 "188 C:\Users\ianwh\github\Universal-VLCB/digitalOut.c
 [v _processOutputs processOutputs `(v  1 e 1 0 ]
 {
 "189
-[v processOutputs@io io `uc  1 a 1 27 ]
+[v processOutputs@io io `uc  1 a 1 50 ]
 "234
 } 0
 "243 C:\Users\ianwh\github\Universal-VLCB/universalEvents.c
 [v _processActions processActions `(v  1 e 1 0 ]
 {
 "297
-[v processActions@nextAction nextAction `uc  1 a 1 54 ]
+[v processActions@nextAction nextAction `uc  1 a 1 77 ]
 "298
-[v processActions@nextIo nextIo `uc  1 a 1 51 ]
+[v processActions@nextIo nextIo `uc  1 a 1 74 ]
 "299
-[v processActions@nextType nextType `uc  1 a 1 49 ]
+[v processActions@nextType nextType `uc  1 a 1 72 ]
 "246
-[v processActions@action action `uc  1 a 1 55 ]
+[v processActions@action action `uc  1 a 1 78 ]
 "244
-[v processActions@io io `uc  1 a 1 53 ]
+[v processActions@io io `uc  1 a 1 76 ]
 "247
-[v processActions@ioAction ioAction `uc  1 a 1 52 ]
+[v processActions@ioAction ioAction `uc  1 a 1 75 ]
 "245
-[v processActions@type type `uc  1 a 1 50 ]
+[v processActions@type type `uc  1 a 1 73 ]
 "249
-[v processActions@peekItem peekItem `uc  1 a 1 48 ]
+[v processActions@peekItem peekItem `uc  1 a 1 71 ]
 "248
-[v processActions@simultaneous simultaneous `uc  1 a 1 47 ]
+[v processActions@simultaneous simultaneous `uc  1 a 1 70 ]
 "340
 } 0
 "72 C:\Users\ianwh\github\Universal-VLCB/outputs.c
@@ -5495,9 +5495,9 @@ FLASH_NVM_TYPE 1
 {
 [v startOutput@io io `uc  1 p 1 wreg ]
 [v startOutput@io io `uc  1 p 1 wreg ]
-[v startOutput@act act `uc  1 p 1 44 ]
-[v startOutput@type type `uc  1 p 1 45 ]
-[v startOutput@io io `uc  1 p 1 46 ]
+[v startOutput@act act `uc  1 p 1 67 ]
+[v startOutput@type type `uc  1 p 1 68 ]
+[v startOutput@io io `uc  1 p 1 69 ]
 "104
 } 0
 "557 C:\Users\ianwh\github\Universal-VLCB/servo.c
@@ -5505,8 +5505,8 @@ FLASH_NVM_TYPE 1
 {
 [v startServoOutput@io io `uc  1 p 1 wreg ]
 [v startServoOutput@io io `uc  1 p 1 wreg ]
-[v startServoOutput@action action `uc  1 p 1 28 ]
-[v startServoOutput@io io `uc  1 p 1 30 ]
+[v startServoOutput@action action `uc  1 p 1 4 ]
+[v startServoOutput@io io `uc  1 p 1 6 ]
 "575
 } 0
 "603
@@ -5514,9 +5514,9 @@ FLASH_NVM_TYPE 1
 {
 [v startMultiOutput@io io `uc  1 p 1 wreg ]
 [v startMultiOutput@io io `uc  1 p 1 wreg ]
-[v startMultiOutput@action action `uc  1 p 1 28 ]
+[v startMultiOutput@action action `uc  1 p 1 4 ]
 "605
-[v startMultiOutput@io io `uc  1 p 1 30 ]
+[v startMultiOutput@io io `uc  1 p 1 6 ]
 "615
 } 0
 "107 C:\Users\ianwh\github\Universal-VLCB/digitalOut.c
@@ -5524,16 +5524,16 @@ FLASH_NVM_TYPE 1
 {
 [v startDigitalOutput@io io `uc  1 p 1 wreg ]
 "109
-[v startDigitalOutput@actionState actionState `E23308  1 a 1 42 ]
+[v startDigitalOutput@actionState actionState `E23308  1 a 1 65 ]
 "110
-[v startDigitalOutput@nvPulseDuration nvPulseDuration `uc  1 a 1 41 ]
+[v startDigitalOutput@nvPulseDuration nvPulseDuration `uc  1 a 1 64 ]
 "108
-[v startDigitalOutput@pinState pinState `E23308  1 a 1 40 ]
+[v startDigitalOutput@pinState pinState `E23308  1 a 1 63 ]
 "107
 [v startDigitalOutput@io io `uc  1 p 1 wreg ]
-[v startDigitalOutput@state state `uc  1 p 1 34 ]
+[v startDigitalOutput@state state `uc  1 p 1 57 ]
 "117
-[v startDigitalOutput@io io `uc  1 p 1 43 ]
+[v startDigitalOutput@io io `uc  1 p 1 66 ]
 "183
 } 0
 "372 C:\Users\ianwh\github\Universal-VLCB/universalEvents.c
@@ -5541,14 +5541,14 @@ FLASH_NVM_TYPE 1
 {
 [v sendInvertedProducedEvent@happening happening `uc  1 p 1 wreg ]
 "373
-[v sendInvertedProducedEvent@state_to_send state_to_send `E23329  1 a 1 33 ]
+[v sendInvertedProducedEvent@state_to_send state_to_send `E23329  1 a 1 56 ]
 "372
 [v sendInvertedProducedEvent@happening happening `uc  1 p 1 wreg ]
-[v sendInvertedProducedEvent@state state `E23329  1 p 1 26 ]
-[v sendInvertedProducedEvent@invert invert `E23309  1 p 1 27 ]
-[v sendInvertedProducedEvent@can_send_on can_send_on `E23309  1 p 1 28 ]
-[v sendInvertedProducedEvent@can_send_off can_send_off `E23309  1 p 1 29 ]
-[v sendInvertedProducedEvent@happening happening `uc  1 p 1 30 ]
+[v sendInvertedProducedEvent@state state `E23329  1 p 1 49 ]
+[v sendInvertedProducedEvent@invert invert `E23309  1 p 1 50 ]
+[v sendInvertedProducedEvent@can_send_on can_send_on `E23309  1 p 1 51 ]
+[v sendInvertedProducedEvent@can_send_off can_send_off `E23309  1 p 1 52 ]
+[v sendInvertedProducedEvent@happening happening `uc  1 p 1 53 ]
 "379
 } 0
 "585 C:\Users\ianwh\github\Universal-VLCB/servo.c
@@ -5556,8 +5556,8 @@ FLASH_NVM_TYPE 1
 {
 [v startBounceOutput@io io `uc  1 p 1 wreg ]
 [v startBounceOutput@io io `uc  1 p 1 wreg ]
-[v startBounceOutput@action action `uc  1 p 1 24 ]
-[v startBounceOutput@io io `uc  1 p 1 25 ]
+[v startBounceOutput@action action `uc  1 p 1 0 ]
+[v startBounceOutput@io io `uc  1 p 1 1 ]
 "596
 } 0
 "113 C:\Users\ianwh\github\Universal-VLCB/outputs.c
@@ -5565,9 +5565,9 @@ FLASH_NVM_TYPE 1
 {
 [v setOutputState@io io `uc  1 p 1 wreg ]
 [v setOutputState@io io `uc  1 p 1 wreg ]
-[v setOutputState@act act `uc  1 p 1 30 ]
-[v setOutputState@type type `uc  1 p 1 31 ]
-[v setOutputState@io io `uc  1 p 1 32 ]
+[v setOutputState@act act `uc  1 p 1 6 ]
+[v setOutputState@type type `uc  1 p 1 7 ]
+[v setOutputState@io io `uc  1 p 1 8 ]
 "145
 } 0
 "625 C:\Users\ianwh\github\Universal-VLCB/servo.c
@@ -5575,8 +5575,8 @@ FLASH_NVM_TYPE 1
 {
 [v setServoState@io io `uc  1 p 1 wreg ]
 [v setServoState@io io `uc  1 p 1 wreg ]
-[v setServoState@action action `uc  1 p 1 28 ]
-[v setServoState@io io `uc  1 p 1 29 ]
+[v setServoState@action action `uc  1 p 1 4 ]
+[v setServoState@io io `uc  1 p 1 5 ]
 "642
 } 0
 "676
@@ -5584,8 +5584,8 @@ FLASH_NVM_TYPE 1
 {
 [v setMultiState@io io `uc  1 p 1 wreg ]
 [v setMultiState@io io `uc  1 p 1 wreg ]
-[v setMultiState@action action `uc  1 p 1 28 ]
-[v setMultiState@io io `uc  1 p 1 29 ]
+[v setMultiState@action action `uc  1 p 1 4 ]
+[v setMultiState@io io `uc  1 p 1 5 ]
 "695
 } 0
 "652
@@ -5593,8 +5593,8 @@ FLASH_NVM_TYPE 1
 {
 [v setBounceState@io io `uc  1 p 1 wreg ]
 [v setBounceState@io io `uc  1 p 1 wreg ]
-[v setBounceState@action action `uc  1 p 1 28 ]
-[v setBounceState@io io `uc  1 p 1 29 ]
+[v setBounceState@action action `uc  1 p 1 4 ]
+[v setBounceState@io io `uc  1 p 1 5 ]
 "669
 } 0
 "188 C:\Users\ianwh\github\Universal-VLCB/outputs.c
@@ -5602,49 +5602,49 @@ FLASH_NVM_TYPE 1
 {
 [v needsStarting@io io `uc  1 p 1 wreg ]
 [v needsStarting@io io `uc  1 p 1 wreg ]
-[v needsStarting@act act `uc  1 p 1 24 ]
-[v needsStarting@type type `uc  1 p 1 25 ]
-[v needsStarting@io io `uc  1 p 1 28 ]
+[v needsStarting@act act `uc  1 p 1 0 ]
+[v needsStarting@type type `uc  1 p 1 1 ]
+[v needsStarting@io io `uc  1 p 1 4 ]
 "223
 } 0
-"459 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
+"462 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
 [v _getTwoAction getTwoAction `(uc  1 e 1 0 ]
 {
-"461
+"464
 } 0
-"498
+"501
 [v _peekTwoActionQueue peekTwoActionQueue `(uc  1 e 1 0 ]
 {
 [v peekTwoActionQueue@index index `uc  1 p 1 wreg ]
-"499
-[v peekTwoActionQueue@qty qty `uc  1 a 1 24 ]
-"498
+"502
+[v peekTwoActionQueue@qty qty `uc  1 a 1 0 ]
+"501
 [v peekTwoActionQueue@index index `uc  1 p 1 wreg ]
-"500
-[v peekTwoActionQueue@index index `uc  1 p 1 25 ]
-"522
+"503
+[v peekTwoActionQueue@index index `uc  1 p 1 1 ]
+"525
 } 0
 "269 C:\Users\ianwh\github\Universal-VLCB/outputs.c
 [v _finaliseOutput finaliseOutput `(v  1 e 1 0 ]
 {
-[v finaliseOutput@type type `uc  1 p 1 24 ]
+[v finaliseOutput@type type `uc  1 p 1 0 ]
 "281
 } 0
 "347 C:\Users\ianwh\github\Universal-VLCB/universalEvents.c
 [v _doWait doWait `(v  1 e 1 0 ]
 {
-[v doWait@duration duration `us  1 p 2 40 ]
+[v doWait@duration duration `us  1 p 2 16 ]
 "360
 } 0
-"489 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
+"492 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
 [v _doneTwoAction doneTwoAction `(v  1 e 1 0 ]
 {
-"491
+"494
 } 0
-"468
+"471
 [v _popTwoAction popTwoAction `(uc  1 e 1 0 ]
 {
-"484
+"487
 } 0
 "397 C:\Users\ianwh\github\Universal-VLCB/universalEvents.c
 [v _doSOD doSOD `(v  1 e 1 0 ]
@@ -5656,90 +5656,90 @@ FLASH_NVM_TYPE 1
 {
 [v startTimedResponse@type type `uc  1 p 1 wreg ]
 [v startTimedResponse@type type `uc  1 p 1 wreg ]
-[v startTimedResponse@serviceIndex serviceIndex `uc  1 p 1 28 ]
-[v startTimedResponse@callback callback `*.38(E23468  1 p 3 29 ]
-[v startTimedResponse@type type `uc  1 p 1 32 ]
+[v startTimedResponse@serviceIndex serviceIndex `uc  1 p 1 4 ]
+[v startTimedResponse@callback callback `*.38(E23468  1 p 3 5 ]
+[v startTimedResponse@type type `uc  1 p 1 8 ]
 "110
 } 0
-"833 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"834 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _findServiceIndex findServiceIndex `(uc  1 e 1 0 ]
 {
 [v findServiceIndex@serviceType serviceType `uc  1 p 1 wreg ]
-"834
-[v findServiceIndex@i i `uc  1 a 1 27 ]
-"833
-[v findServiceIndex@serviceType serviceType `uc  1 p 1 wreg ]
 "835
-[v findServiceIndex@serviceType serviceType `uc  1 p 1 26 ]
-"841
+[v findServiceIndex@i i `uc  1 a 1 3 ]
+"834
+[v findServiceIndex@serviceType serviceType `uc  1 p 1 wreg ]
+"836
+[v findServiceIndex@serviceType serviceType `uc  1 p 1 2 ]
+"842
 } 0
-"528 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
+"531 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
 [v _deleteTwoActionQueue deleteTwoActionQueue `(v  1 e 1 0 ]
 {
 [v deleteTwoActionQueue@index index `uc  1 p 1 wreg ]
-"529
-[v deleteTwoActionQueue@qty qty `uc  1 a 1 24 ]
-"528
+"532
+[v deleteTwoActionQueue@qty qty `uc  1 a 1 2 ]
+"531
 [v deleteTwoActionQueue@index index `uc  1 p 1 wreg ]
-"530
-[v deleteTwoActionQueue@index index `uc  1 p 1 25 ]
-"552
+"533
+[v deleteTwoActionQueue@index index `uc  1 p 1 3 ]
+"581
 } 0
 "229 C:\Users\ianwh\github\Universal-VLCB/outputs.c
 [v _completed completed `(E23309  1 e 1 0 ]
 {
 [v completed@io io `uc  1 p 1 wreg ]
 [v completed@io io `uc  1 p 1 wreg ]
-[v completed@action action `uc  1 p 1 24 ]
-[v completed@type type `uc  1 p 1 25 ]
-[v completed@io io `uc  1 p 1 29 ]
+[v completed@action action `uc  1 p 1 0 ]
+[v completed@type type `uc  1 p 1 1 ]
+[v completed@io io `uc  1 p 1 5 ]
 "260
 } 0
 "91 C:\Users\ianwh\github\Universal-VLCB/analogue.c
 [v _pollAnalogue pollAnalogue `(v  1 e 1 0 ]
 {
 "92
-[v pollAnalogue@adc adc `us  1 a 2 39 ]
+[v pollAnalogue@adc adc `us  1 a 2 62 ]
 "94
-[v pollAnalogue@lthreshold lthreshold `s  1 a 2 35 ]
+[v pollAnalogue@lthreshold lthreshold `s  1 a 2 58 ]
 "96
-[v pollAnalogue@lhysteresis lhysteresis `s  1 a 2 33 ]
+[v pollAnalogue@lhysteresis lhysteresis `s  1 a 2 56 ]
 "95
-[v pollAnalogue@hthreshold hthreshold `s  1 a 2 31 ]
+[v pollAnalogue@hthreshold hthreshold `s  1 a 2 54 ]
 "97
-[v pollAnalogue@hhysteresis hhysteresis `s  1 a 2 29 ]
+[v pollAnalogue@hhysteresis hhysteresis `s  1 a 2 52 ]
 "98
-[v pollAnalogue@type type `uc  1 a 1 38 ]
+[v pollAnalogue@type type `uc  1 a 1 61 ]
 "99
-[v pollAnalogue@flags flags `uc  1 a 1 37 ]
+[v pollAnalogue@flags flags `uc  1 a 1 60 ]
 "262
 } 0
-"1222 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"1223 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _sendMessage7 sendMessage7 `(v  1 e 1 0 ]
 {
 [v sendMessage7@opc opc `E22929  1 p 1 wreg ]
 [v sendMessage7@opc opc `E22929  1 p 1 wreg ]
-[v sendMessage7@data1 data1 `uc  1 p 1 14 ]
-[v sendMessage7@data2 data2 `uc  1 p 1 15 ]
-[v sendMessage7@data3 data3 `uc  1 p 1 16 ]
-[v sendMessage7@data4 data4 `uc  1 p 1 17 ]
-[v sendMessage7@data5 data5 `uc  1 p 1 18 ]
-[v sendMessage7@data6 data6 `uc  1 p 1 19 ]
-[v sendMessage7@data7 data7 `uc  1 p 1 20 ]
-[v sendMessage7@opc opc `E22929  1 p 1 46 ]
-"1224
+[v sendMessage7@data1 data1 `uc  1 p 1 36 ]
+[v sendMessage7@data2 data2 `uc  1 p 1 37 ]
+[v sendMessage7@data3 data3 `uc  1 p 1 38 ]
+[v sendMessage7@data4 data4 `uc  1 p 1 39 ]
+[v sendMessage7@data5 data5 `uc  1 p 1 40 ]
+[v sendMessage7@data6 data6 `uc  1 p 1 41 ]
+[v sendMessage7@data7 data7 `uc  1 p 1 42 ]
+[v sendMessage7@opc opc `E22929  1 p 1 43 ]
+"1225
 } 0
 "95 C:\Users\ianwh\github\Universal-VLCB/inputs.c
 [v _inputScan inputScan `(v  1 e 1 0 ]
 {
 "104
-[v inputScan@change change `E23259  1 a 1 30 ]
+[v inputScan@change change `E23259  1 a 1 53 ]
 "102
-[v inputScan@input input `uc  1 a 1 31 ]
+[v inputScan@input input `uc  1 a 1 54 ]
 "97
-[v inputScan@flags flags `uc  1 a 1 32 ]
+[v inputScan@flags flags `uc  1 a 1 55 ]
 "96
-[v inputScan@type type `uc  1 a 1 29 ]
+[v inputScan@type type `uc  1 a 1 52 ]
 "166
 } 0
 "217 C:\Users\ianwh\github/VLCBlib_PIC/event_producer_happening.c
@@ -5749,58 +5749,58 @@ FLASH_NVM_TYPE 1
 [s S198 . 2 `uc 1 lo 1 0 `uc 1 hi 1 1 ]
 "218
 [u S1037 Word 2 `S198 1 bytes 2 0 `us 1 word 2 0 ]
-[v sendProducedEvent@producedEventNN producedEventNN `S1037  1 a 2 23 ]
+[v sendProducedEvent@producedEventNN producedEventNN `S1037  1 a 2 46 ]
 "219
-[v sendProducedEvent@producedEventEN producedEventEN `S1037  1 a 2 21 ]
+[v sendProducedEvent@producedEventEN producedEventEN `S1037  1 a 2 44 ]
 "220
-[v sendProducedEvent@opc opc `uc  1 a 1 20 ]
+[v sendProducedEvent@opc opc `uc  1 a 1 43 ]
 "217
 [v sendProducedEvent@happening happening `uc  1 p 1 wreg ]
-[v sendProducedEvent@onOff onOff `E23278  1 p 1 18 ]
+[v sendProducedEvent@onOff onOff `E23278  1 p 1 41 ]
 "226
-[v sendProducedEvent@happening happening `uc  1 p 1 25 ]
+[v sendProducedEvent@happening happening `uc  1 p 1 48 ]
 "280
 } 0
-"1180 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"1181 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _sendMessage4 sendMessage4 `(v  1 e 1 0 ]
 {
 [v sendMessage4@opc opc `E22929  1 p 1 wreg ]
 [v sendMessage4@opc opc `E22929  1 p 1 wreg ]
-[v sendMessage4@data1 data1 `uc  1 p 1 14 ]
-[v sendMessage4@data2 data2 `uc  1 p 1 15 ]
-[v sendMessage4@data3 data3 `uc  1 p 1 16 ]
-[v sendMessage4@data4 data4 `uc  1 p 1 17 ]
-[v sendMessage4@opc opc `E22929  1 p 1 46 ]
-"1182
+[v sendMessage4@data1 data1 `uc  1 p 1 36 ]
+[v sendMessage4@data2 data2 `uc  1 p 1 37 ]
+[v sendMessage4@data3 data3 `uc  1 p 1 38 ]
+[v sendMessage4@data4 data4 `uc  1 p 1 39 ]
+[v sendMessage4@opc opc `E22929  1 p 1 40 ]
+"1183
 } 0
-"1238
+"1239
 [v _sendMessage sendMessage `(v  1 e 1 0 ]
 {
 [v sendMessage@opc opc `E22929  1 p 1 wreg ]
 [v sendMessage@opc opc `E22929  1 p 1 wreg ]
-[v sendMessage@len len `uc  1 p 1 6 ]
-[v sendMessage@data1 data1 `uc  1 p 1 7 ]
-[v sendMessage@data2 data2 `uc  1 p 1 8 ]
-[v sendMessage@data3 data3 `uc  1 p 1 9 ]
-[v sendMessage@data4 data4 `uc  1 p 1 10 ]
-[v sendMessage@data5 data5 `uc  1 p 1 11 ]
-[v sendMessage@data6 data6 `uc  1 p 1 12 ]
-[v sendMessage@data7 data7 `uc  1 p 1 13 ]
-[v sendMessage@opc opc `E22929  1 p 1 45 ]
-"1253
+[v sendMessage@len len `uc  1 p 1 27 ]
+[v sendMessage@data1 data1 `uc  1 p 1 28 ]
+[v sendMessage@data2 data2 `uc  1 p 1 29 ]
+[v sendMessage@data3 data3 `uc  1 p 1 30 ]
+[v sendMessage@data4 data4 `uc  1 p 1 31 ]
+[v sendMessage@data5 data5 `uc  1 p 1 32 ]
+[v sendMessage@data6 data6 `uc  1 p 1 33 ]
+[v sendMessage@data7 data7 `uc  1 p 1 34 ]
+[v sendMessage@opc opc `E22929  1 p 1 35 ]
+"1254
 } 0
 "574 C:\Users\ianwh\github/VLCBlib_PIC/can18_can_2.c
 [v _canSendMessage canSendMessage `(E23619  1 s 1 canSendMessage ]
 {
 "576
-[v canSendMessage@txFifoObj txFifoObj `*.39uc  1 a 2 4 ]
+[v canSendMessage@txFifoObj txFifoObj `*.39uc  1 a 2 25 ]
 [s S188 Message 9 `uc 1 len 1 0 `E22879 1 opc 1 1 `[7]uc 1 bytes 7 2 ]
 "581
-[v canSendMessage@m m `*.39S188  1 a 2 2 ]
+[v canSendMessage@m m `*.39S188  1 a 2 23 ]
 "578
-[v canSendMessage@temp temp `us  1 a 2 0 ]
+[v canSendMessage@temp temp `us  1 a 2 21 ]
 "574
-[v canSendMessage@mp mp `*.39S188  1 p 2 37 ]
+[v canSendMessage@mp mp `*.39S188  1 p 2 13 ]
 "673
 } 0
 "781
@@ -5808,52 +5808,52 @@ FLASH_NVM_TYPE 1
 {
 [v startEnumeration@txWaiting txWaiting `E23475  1 p 1 wreg ]
 "782
-[v startEnumeration@i i `uc  1 a 1 35 ]
+[v startEnumeration@i i `uc  1 a 1 11 ]
 "781
 [v startEnumeration@txWaiting txWaiting `E23475  1 p 1 wreg ]
 "784
-[v startEnumeration@txWaiting txWaiting `E23475  1 p 1 34 ]
+[v startEnumeration@txWaiting txWaiting `E23475  1 p 1 10 ]
 "795
 } 0
 "684
 [v _sendRTR sendRTR `(v  1 s 1 sendRTR ]
 {
 "685
-[v sendRTR@txFifoObj txFifoObj `*.39uc  1 a 2 24 ]
+[v sendRTR@txFifoObj txFifoObj `*.39uc  1 a 2 0 ]
 "693
 } 0
-"1130 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"1131 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _isEvent isEvent `(E23475  1 e 1 0 ]
 {
 [v isEvent@opc opc `uc  1 p 1 wreg ]
 [v isEvent@opc opc `uc  1 p 1 wreg ]
-[v isEvent@opc opc `uc  1 p 1 25 ]
-"1132
+[v isEvent@opc opc `uc  1 p 1 1 ]
+"1133
 } 0
-"848
+"849
 [v _have have `(E23602  1 e 1 0 ]
 {
 [v have@id id `uc  1 p 1 wreg ]
-"849
-[v have@i i `uc  1 a 1 27 ]
-"848
-[v have@id id `uc  1 p 1 wreg ]
 "850
-[v have@id id `uc  1 p 1 26 ]
-"856
+[v have@i i `uc  1 a 1 3 ]
+"849
+[v have@id id `uc  1 p 1 wreg ]
+"851
+[v have@id id `uc  1 p 1 2 ]
+"857
 } 0
 "536 C:\Users\ianwh\github/VLCBlib_PIC/can18_can_2.c
 [v _getNumTxBuffersInUse getNumTxBuffersInUse `(uc  1 s 1 getNumTxBuffersInUse ]
 {
 "540
-[v getNumTxBuffersInUse@i16 i16 `s  1 a 2 28 ]
+[v getNumTxBuffersInUse@i16 i16 `s  1 a 2 4 ]
 "547
 } 0
 "554
 [v _getNumRxBuffersInUse getNumRxBuffersInUse `(uc  1 s 1 getNumRxBuffersInUse ]
 {
 "558
-[v getNumRxBuffersInUse@i16 i16 `s  1 a 2 28 ]
+[v getNumRxBuffersInUse@i16 i16 `s  1 a 2 4 ]
 "565
 } 0
 "110 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.h
@@ -5862,10 +5862,10 @@ FLASH_NVM_TYPE 1
 [v _getNextWriteMessage getNextWriteMessage `(*.39S188  1 e 3 0 ]
 {
 "81
-[v getNextWriteMessage@wr wr `uc  1 a 1 36 ]
+[v getNextWriteMessage@wr wr `uc  1 a 1 12 ]
 "80
 [s S3277 MessageQueue 5 `*.39S188 1 messages 2 0 `uc 1 readIndex 1 2 `uc 1 writeIndex 1 3 `uc 1 size 1 4 ]
-[v getNextWriteMessage@q q `*.39S3277  1 p 2 24 ]
+[v getNextWriteMessage@q q `*.39S3277  1 p 2 0 ]
 "87
 } 0
 "173 C:\Users\ianwh\github\Universal-VLCB/inputs.c
@@ -5873,46 +5873,46 @@ FLASH_NVM_TYPE 1
 {
 [v readInput@io io `uc  1 p 1 wreg ]
 [v readInput@io io `uc  1 p 1 wreg ]
-[v readInput@io io `uc  1 p 1 30 ]
+[v readInput@io io `uc  1 p 1 6 ]
 "191
 } 0
-"156 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
+"158 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
 [v _initRomOps initRomOps `(v  1 e 1 0 ]
 {
-"164
+"166
 } 0
-"966 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"967 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _checkPowerOnPb checkPowerOnPb `(v  1 s 1 checkPowerOnPb ]
 {
-"967
-[v checkPowerOnPb@i i `uc  1 a 1 82 ]
-"992
+"968
+[v checkPowerOnPb@i i `uc  1 a 1 102 ]
+"993
 } 0
 "235 C:\Users\ianwh\github/VLCBlib_PIC/statusLeds2.c
 [v _showStatus showStatus `(v  1 e 1 0 ]
 {
 [v showStatus@s s `E23437  1 p 1 wreg ]
 [v showStatus@s s `E23437  1 p 1 wreg ]
-[v showStatus@s s `E23437  1 p 1 26 ]
+[v showStatus@s s `E23437  1 p 1 2 ]
 "285
 } 0
-"941 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"942 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _pbUpTimer pbUpTimer `(uc  1 e 1 0 ]
 {
 [v pbUpTimer@timeout timeout `uc  1 p 1 wreg ]
 [v pbUpTimer@timeout timeout `uc  1 p 1 wreg ]
-"943
-[v pbUpTimer@timeout timeout `uc  1 p 1 4 ]
-"952
+"944
+[v pbUpTimer@timeout timeout `uc  1 p 1 27 ]
+"953
 } 0
-"922
+"923
 [v _pbDownTimer pbDownTimer `(uc  1 e 1 0 ]
 {
 [v pbDownTimer@timeout timeout `uc  1 p 1 wreg ]
 [v pbDownTimer@timeout timeout `uc  1 p 1 wreg ]
-"924
-[v pbDownTimer@timeout timeout `uc  1 p 1 4 ]
-"933
+"925
+[v pbDownTimer@timeout timeout `uc  1 p 1 27 ]
+"934
 } 0
 "89 C:\Users\ianwh\github/VLCBlib_PIC/statusLeds2.c
 [v _leds_poll leds_poll `(v  1 e 1 0 ]
@@ -5926,61 +5926,61 @@ FLASH_NVM_TYPE 1
 "159
 [s S34 TickWords 4 `us 1 w0 2 0 `us 1 w1 2 2 ]
 [u S37 _TickValue 4 `ul 1 val 4 0 `S29 1 byte 4 0 `[4]uc 1 v 4 0 `S34 1 word 4 0 ]
-[v tickGet@currentTime currentTime `S37  1 a 4 30 ]
+[v tickGet@currentTime currentTime `S37  1 a 4 6 ]
 "162
-[v tickGet@IntFlag1 IntFlag1 `uc  1 a 1 29 ]
+[v tickGet@IntFlag1 IntFlag1 `uc  1 a 1 5 ]
 "163
-[v tickGet@IntFlag2 IntFlag2 `uc  1 a 1 28 ]
+[v tickGet@IntFlag2 IntFlag2 `uc  1 a 1 4 ]
 "194
 } 0
 "15 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\Umul32.c
 [v ___lmul __lmul `(ul  1 e 4 0 ]
 {
 "17
-[v ___lmul@product product `ul  1 a 4 36 ]
+[v ___lmul@product product `ul  1 a 4 12 ]
 "15
-[v ___lmul@multiplier multiplier `ul  1 p 4 28 ]
-[v ___lmul@multiplicand multiplicand `ul  1 p 4 32 ]
+[v ___lmul@multiplier multiplier `ul  1 p 4 4 ]
+[v ___lmul@multiplicand multiplicand `ul  1 p 4 8 ]
 "129
 } 0
 "7 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\__lldiv.c
 [v ___lldiv __lldiv `(ul  1 e 4 0 ]
 {
 "10
-[v ___lldiv@quotient quotient `ul  1 a 4 42 ]
+[v ___lldiv@quotient quotient `ul  1 a 4 18 ]
 "11
-[v ___lldiv@counter counter `uc  1 a 1 46 ]
+[v ___lldiv@counter counter `uc  1 a 1 22 ]
 "7
-[v ___lldiv@dividend dividend `ul  1 p 4 34 ]
-[v ___lldiv@divisor divisor `ul  1 p 4 38 ]
+[v ___lldiv@dividend dividend `ul  1 p 4 10 ]
+[v ___lldiv@divisor divisor `ul  1 p 4 14 ]
 "30
 } 0
-"867 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"868 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _factoryReset factoryReset `(v  1 e 1 0 ]
 {
-"868
-[v factoryReset@i i `uc  1 a 1 81 ]
-"879
+"869
+[v factoryReset@i i `uc  1 a 1 101 ]
+"880
 } 0
 "126 C:\Users\ianwh\github/VLCBlib_PIC/nv.c
-[v _nvFactoryReset nvFactoryReset `(v  1 s 1 nvFactoryReset ]
+[v _nvFactoryReset nvFactoryReset `R(v  1 s 1 nvFactoryReset ]
 {
 "127
-[v nvFactoryReset@i i `uc  1 a 1 46 ]
+[v nvFactoryReset@i i `uc  1 a 1 0 ]
 "131
-} 0
+} 1
 "279 C:\Users\ianwh\github/VLCBlib_PIC/mns.c
-[v _mnsFactoryReset mnsFactoryReset `(v  1 s 1 mnsFactoryReset ]
+[v _mnsFactoryReset mnsFactoryReset `RR(v  1 s 1 mnsFactoryReset ]
 {
 "290
 } 0
 "210 C:\Users\ianwh\github/VLCBlib_PIC/can18_can_2.c
-[v _canFactoryReset canFactoryReset `(v  1 s 1 canFactoryReset ]
+[v _canFactoryReset canFactoryReset `R(v  1 s 1 canFactoryReset ]
 {
 "213
 } 0
 "353 C:\Users\ianwh\github/VLCBlib_PIC/event_teach_large.c
-[v _teachFactoryReset teachFactoryReset `(v  1 s 1 teachFactoryReset ]
+[v _teachFactoryReset teachFactoryReset `R(v  1 s 1 teachFactoryReset ]
 {
 "355
 } 0
@@ -5988,7 +5988,7 @@ FLASH_NVM_TYPE 1
 [v _clearAllEvents clearAllEvents `(v  1 s 1 clearAllEvents ]
 {
 "550
-[v clearAllEvents@tableIndex tableIndex `uc  1 a 1 25 ]
+[v clearAllEvents@tableIndex tableIndex `uc  1 a 1 45 ]
 "559
 } 0
 "68 C:\Users\ianwh\github\Universal-VLCB/universalNv.c
@@ -5996,38 +5996,38 @@ FLASH_NVM_TYPE 1
 {
 [v APP_nvDefault@index index `uc  1 p 1 wreg ]
 [v APP_nvDefault@index index `uc  1 p 1 wreg ]
-[v APP_nvDefault@index index `uc  1 p 1 36 ]
+[v APP_nvDefault@index index `uc  1 p 1 12 ]
 "94
 } 0
 "7 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\awmod.c
 [v ___awmod __awmod `(i  1 e 2 0 ]
 {
 "10
-[v ___awmod@sign sign `uc  1 a 1 29 ]
-[v ___awmod@counter counter `uc  1 a 1 28 ]
+[v ___awmod@sign sign `uc  1 a 1 5 ]
+[v ___awmod@counter counter `uc  1 a 1 4 ]
 "7
-[v ___awmod@dividend dividend `i  1 p 2 24 ]
-[v ___awmod@divisor divisor `i  1 p 2 26 ]
+[v ___awmod@dividend dividend `i  1 p 2 0 ]
+[v ___awmod@divisor divisor `i  1 p 2 2 ]
 "34
 } 0
 "7 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\awdiv.c
 [v ___awdiv __awdiv `(i  1 e 2 0 ]
 {
 "10
-[v ___awdiv@quotient quotient `i  1 a 2 34 ]
+[v ___awdiv@quotient quotient `i  1 a 2 10 ]
 "11
-[v ___awdiv@sign sign `uc  1 a 1 33 ]
-[v ___awdiv@counter counter `uc  1 a 1 32 ]
+[v ___awdiv@sign sign `uc  1 a 1 9 ]
+[v ___awdiv@counter counter `uc  1 a 1 8 ]
 "7
-[v ___awdiv@dividend dividend `i  1 p 2 28 ]
-[v ___awdiv@divisor divisor `i  1 p 2 30 ]
+[v ___awdiv@dividend dividend `i  1 p 2 4 ]
+[v ___awdiv@divisor divisor `i  1 p 2 6 ]
 "41
 } 0
 "218 C:\Users\ianwh\github\Universal-VLCB/main.c
 [v _APP_factoryReset APP_factoryReset `(v  1 e 1 0 ]
 {
 "219
-[v APP_factoryReset@io io `uc  1 a 1 78 ]
+[v APP_factoryReset@io io `uc  1 a 1 98 ]
 "227
 } 0
 "551
@@ -6035,12 +6035,12 @@ FLASH_NVM_TYPE 1
 {
 [v setType@io io `uc  1 p 1 wreg ]
 "552
-[v setType@index index `uc  1 a 1 76 ]
+[v setType@index index `uc  1 a 1 96 ]
 "551
 [v setType@io io `uc  1 p 1 wreg ]
-[v setType@type type `uc  1 p 1 72 ]
+[v setType@type type `uc  1 p 1 92 ]
 "554
-[v setType@io io `uc  1 p 1 77 ]
+[v setType@io io `uc  1 p 1 97 ]
 "587
 } 0
 "85 C:\Users\ianwh\github\Universal-VLCB/analogue.c
@@ -6048,39 +6048,39 @@ FLASH_NVM_TYPE 1
 {
 [v initAnaloguePort@io io `uc  1 p 1 wreg ]
 [v initAnaloguePort@io io `uc  1 p 1 wreg ]
-[v initAnaloguePort@io io `uc  1 p 1 24 ]
+[v initAnaloguePort@io io `uc  1 p 1 0 ]
 "88
 } 0
-"345 C:\Users\ianwh\github\Universal-VLCB/universalNv.c
+"348 C:\Users\ianwh\github\Universal-VLCB/universalNv.c
 [v _defaultNVs defaultNVs `(v  1 e 1 0 ]
 {
 [v defaultNVs@io io `uc  1 p 1 wreg ]
-"346
-[v defaultNVs@i i `uc  1 a 1 5 ]
-"345
-[v defaultNVs@io io `uc  1 p 1 wreg ]
-[v defaultNVs@type type `uc  1 p 1 1 ]
+"349
+[v defaultNVs@i i `uc  1 a 1 28 ]
 "348
-[v defaultNVs@io io `uc  1 p 1 4 ]
-"352
+[v defaultNVs@io io `uc  1 p 1 wreg ]
+[v defaultNVs@type type `uc  1 p 1 24 ]
+"351
+[v defaultNVs@io io `uc  1 p 1 27 ]
+"355
 } 0
 "199 C:\Users\ianwh\github/VLCBlib_PIC/nv.c
 [v _saveNV saveNV `(v  1 e 1 0 ]
 {
 [v saveNV@index index `uc  1 p 1 wreg ]
 [v saveNV@index index `uc  1 p 1 wreg ]
-[v saveNV@value value `uc  1 p 1 44 ]
+[v saveNV@value value `uc  1 p 1 20 ]
 "201
-[v saveNV@index index `uc  1 p 1 0 ]
+[v saveNV@index index `uc  1 p 1 23 ]
 "204
 } 0
 "162
 [v _loadNvCache loadNvCache `(v  1 e 1 0 ]
 {
 "164
-[v loadNvCache@temp temp `s  1 a 2 38 ]
+[v loadNvCache@temp temp `s  1 a 2 14 ]
 "163
-[v loadNvCache@i i `uc  1 a 1 40 ]
+[v loadNvCache@i i `uc  1 a 1 16 ]
 "174
 } 0
 "110 C:\Users\ianwh\github\Universal-VLCB/universalEvents.c
@@ -6088,11 +6088,11 @@ FLASH_NVM_TYPE 1
 {
 [v defaultEvents@io io `uc  1 p 1 wreg ]
 "111
-[v defaultEvents@en en `us  1 a 2 69 ]
+[v defaultEvents@en en `us  1 a 2 89 ]
 "110
 [v defaultEvents@io io `uc  1 p 1 wreg ]
-[v defaultEvents@type type `uc  1 p 1 68 ]
-[v defaultEvents@io io `uc  1 p 1 71 ]
+[v defaultEvents@type type `uc  1 p 1 88 ]
+[v defaultEvents@io io `uc  1 p 1 91 ]
 "191
 } 0
 "232
@@ -6100,7 +6100,7 @@ FLASH_NVM_TYPE 1
 {
 [v clearEvents@io io `uc  1 p 1 wreg ]
 [v clearEvents@io io `uc  1 p 1 wreg ]
-[v clearEvents@io io `uc  1 p 1 57 ]
+[v clearEvents@io io `uc  1 p 1 77 ]
 "236
 } 0
 "287 C:\Users\ianwh\github/VLCBlib_PIC/event_producer_happening.c
@@ -6108,57 +6108,57 @@ FLASH_NVM_TYPE 1
 {
 [v deleteHappeningRange@happening happening `uc  1 p 1 wreg ]
 "292
-[v deleteHappeningRange@h h `uc  1 a 1 54 ]
+[v deleteHappeningRange@h h `uc  1 a 1 74 ]
 "288
-[v deleteHappeningRange@tableIndex tableIndex `uc  1 a 1 55 ]
+[v deleteHappeningRange@tableIndex tableIndex `uc  1 a 1 75 ]
 "287
 [v deleteHappeningRange@happening happening `uc  1 p 1 wreg ]
-[v deleteHappeningRange@number number `uc  1 p 1 47 ]
+[v deleteHappeningRange@number number `uc  1 p 1 67 ]
 "289
-[v deleteHappeningRange@happening happening `uc  1 p 1 53 ]
+[v deleteHappeningRange@happening happening `uc  1 p 1 73 ]
 "305
 } 0
-"574 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
+"633 C:\Users\ianwh\github\Universal-VLCB/event_consumerDualActionQueue.c
 [v _deleteActionRange deleteActionRange `(v  1 e 1 0 ]
 {
 [v deleteActionRange@action action `uc  1 p 1 wreg ]
-"579
-[v deleteActionRange@e e `uc  1 a 1 55 ]
-"578
-[v deleteActionRange@updated updated `E23308  1 a 1 53 ]
-"575
-[v deleteActionRange@tableIndex tableIndex `uc  1 a 1 56 ]
-"574
+"638
+[v deleteActionRange@e e `uc  1 a 1 75 ]
+"637
+[v deleteActionRange@updated updated `E23308  1 a 1 73 ]
+"634
+[v deleteActionRange@tableIndex tableIndex `uc  1 a 1 76 ]
+"633
 [v deleteActionRange@action action `uc  1 p 1 wreg ]
-[v deleteActionRange@number number `uc  1 p 1 47 ]
-"576
-[v deleteActionRange@action action `uc  1 p 1 54 ]
-"599
+[v deleteActionRange@number number `uc  1 p 1 67 ]
+"635
+[v deleteActionRange@action action `uc  1 p 1 74 ]
+"658
 } 0
 "942 C:\Users\ianwh\github/VLCBlib_PIC/event_teach_large.c
 [v _addEvent addEvent `(uc  1 e 1 0 ]
 {
 "962
-[v addEvent@e e `uc  1 a 1 66 ]
-[s S6895 . 1 `uc 1 eVsUsed 1 0 :4:0 
+[v addEvent@e e `uc  1 a 1 86 ]
+[s S6901 . 1 `uc 1 eVsUsed 1 0 :4:0 
 `uc 1 continued 1 0 :1:4 
 `uc 1 continuation 1 0 :1:5 
 `uc 1 forceOwnNN 1 0 :1:6 
 `uc 1 freeEntry 1 0 :1:7 
 ]
 "959
-[u S6901 . 1 `S6895 1 . 1 0 `uc 1 asByte 1 0 ]
-[v addEvent@f f `S6901  1 a 1 65 ]
+[u S6907 . 1 `S6901 1 . 1 0 `uc 1 asByte 1 0 ]
+[v addEvent@f f `S6907  1 a 1 85 ]
 "943
-[v addEvent@tableIndex tableIndex `uc  1 a 1 67 ]
+[v addEvent@tableIndex tableIndex `uc  1 a 1 87 ]
 "944
-[v addEvent@error error `uc  1 a 1 64 ]
+[v addEvent@error error `uc  1 a 1 84 ]
 "942
-[v addEvent@nodeNumber nodeNumber `us  1 p 2 47 ]
-[v addEvent@eventNumber eventNumber `us  1 p 2 49 ]
-[v addEvent@evNum evNum `uc  1 p 1 51 ]
-[v addEvent@evVal evVal `uc  1 p 1 52 ]
-[v addEvent@forceOwnNN forceOwnNN `E23308  1 p 1 53 ]
+[v addEvent@nodeNumber nodeNumber `us  1 p 2 67 ]
+[v addEvent@eventNumber eventNumber `us  1 p 2 69 ]
+[v addEvent@evNum evNum `uc  1 p 1 71 ]
+[v addEvent@evVal evVal `uc  1 p 1 72 ]
+[v addEvent@forceOwnNN forceOwnNN `E23308  1 p 1 73 ]
 "994
 } 0
 "1043
@@ -6166,35 +6166,35 @@ FLASH_NVM_TYPE 1
 {
 [v writeEv@tableIndex tableIndex `uc  1 p 1 wreg ]
 "1076
-[v writeEv@e e `uc  1 a 1 43 ]
-[s S6895 . 1 `uc 1 eVsUsed 1 0 :4:0 
+[v writeEv@e e `uc  1 a 1 63 ]
+[s S6901 . 1 `uc 1 eVsUsed 1 0 :4:0 
 `uc 1 continued 1 0 :1:4 
 `uc 1 continuation 1 0 :1:5 
 `uc 1 forceOwnNN 1 0 :1:6 
 `uc 1 freeEntry 1 0 :1:7 
 ]
 "1073
-[u S6901 . 1 `S6895 1 . 1 0 `uc 1 asByte 1 0 ]
-[v writeEv@nextF nextF `S6901  1 a 1 42 ]
+[u S6907 . 1 `S6901 1 . 1 0 `uc 1 asByte 1 0 ]
+[v writeEv@nextF nextF `S6907  1 a 1 62 ]
 "1050
-[v writeEv@nextIdx nextIdx `uc  1 a 1 46 ]
-[s S6895 . 1 `uc 1 eVsUsed 1 0 :4:0 
+[v writeEv@nextIdx nextIdx `uc  1 a 1 66 ]
+[s S6901 . 1 `uc 1 eVsUsed 1 0 :4:0 
 `uc 1 continued 1 0 :1:4 
 `uc 1 continuation 1 0 :1:5 
 `uc 1 forceOwnNN 1 0 :1:6 
 `uc 1 freeEntry 1 0 :1:7 
 ]
 "1044
-[u S6901 . 1 `S6895 1 . 1 0 `uc 1 asByte 1 0 ]
-[v writeEv@f f `S6901  1 a 1 44 ]
+[u S6907 . 1 `S6901 1 . 1 0 `uc 1 asByte 1 0 ]
+[v writeEv@f f `S6907  1 a 1 64 ]
 "1045
-[v writeEv@startIndex startIndex `uc  1 a 1 41 ]
+[v writeEv@startIndex startIndex `uc  1 a 1 61 ]
 "1043
 [v writeEv@tableIndex tableIndex `uc  1 p 1 wreg ]
-[v writeEv@evNum evNum `uc  1 p 1 29 ]
-[v writeEv@evVal evVal `uc  1 p 1 30 ]
+[v writeEv@evNum evNum `uc  1 p 1 49 ]
+[v writeEv@evVal evVal `uc  1 p 1 50 ]
 "1045
-[v writeEv@tableIndex tableIndex `uc  1 p 1 45 ]
+[v writeEv@tableIndex tableIndex `uc  1 p 1 65 ]
 "1114
 } 0
 "912
@@ -6202,65 +6202,65 @@ FLASH_NVM_TYPE 1
 {
 [v checkRemoveTableEntry@tableIndex tableIndex `uc  1 p 1 wreg ]
 "913
-[v checkRemoveTableEntry@e e `uc  1 a 1 28 ]
+[v checkRemoveTableEntry@e e `uc  1 a 1 48 ]
 "912
 [v checkRemoveTableEntry@tableIndex tableIndex `uc  1 p 1 wreg ]
 "915
-[v checkRemoveTableEntry@tableIndex tableIndex `uc  1 p 1 27 ]
+[v checkRemoveTableEntry@tableIndex tableIndex `uc  1 p 1 47 ]
 "926
 } 0
 "876
 [v _removeTableEntry removeTableEntry `(uc  1 s 1 removeTableEntry ]
 {
 [v removeTableEntry@tableIndex tableIndex `uc  1 p 1 wreg ]
-[s S6895 . 1 `uc 1 eVsUsed 1 0 :4:0 
+[s S6901 . 1 `uc 1 eVsUsed 1 0 :4:0 
 `uc 1 continued 1 0 :1:4 
 `uc 1 continuation 1 0 :1:5 
 `uc 1 forceOwnNN 1 0 :1:6 
 `uc 1 freeEntry 1 0 :1:7 
 ]
 "877
-[u S6901 . 1 `S6895 1 . 1 0 `uc 1 asByte 1 0 ]
-[v removeTableEntry@f f `S6901  1 a 1 25 ]
+[u S6907 . 1 `S6901 1 . 1 0 `uc 1 asByte 1 0 ]
+[v removeTableEntry@f f `S6907  1 a 1 45 ]
 "876
 [v removeTableEntry@tableIndex tableIndex `uc  1 p 1 wreg ]
 "882
-[v removeTableEntry@tableIndex tableIndex `uc  1 p 1 26 ]
+[v removeTableEntry@tableIndex tableIndex `uc  1 p 1 46 ]
 "904
 } 0
 "1335
 [v _rebuildHashtable rebuildHashtable `(v  1 e 1 0 ]
 {
 "1357
-[v rebuildHashtable@ev ev `s  1 a 2 15 ]
+[v rebuildHashtable@ev ev `s  1 a 2 35 ]
 "1339
-[v rebuildHashtable@tableIndex tableIndex `uc  1 a 1 20 ]
+[v rebuildHashtable@tableIndex tableIndex `uc  1 a 1 40 ]
 "1338
-[v rebuildHashtable@chainIdx chainIdx `uc  1 a 1 19 ]
+[v rebuildHashtable@chainIdx chainIdx `uc  1 a 1 39 ]
 "1343
-[v rebuildHashtable@happening happening `uc  1 a 1 18 ]
+[v rebuildHashtable@happening happening `uc  1 a 1 38 ]
 "1337
-[v rebuildHashtable@hash hash `uc  1 a 1 17 ]
+[v rebuildHashtable@hash hash `uc  1 a 1 37 ]
 "1391
 } 0
 "1123
 [v _getEv getEv `(s  1 e 2 0 ]
 {
 [v getEv@tableIndex tableIndex `uc  1 p 1 wreg ]
-[s S6895 . 1 `uc 1 eVsUsed 1 0 :4:0 
+[s S6901 . 1 `uc 1 eVsUsed 1 0 :4:0 
 `uc 1 continued 1 0 :1:4 
 `uc 1 continuation 1 0 :1:5 
 `uc 1 forceOwnNN 1 0 :1:6 
 `uc 1 freeEntry 1 0 :1:7 
 ]
 "1124
-[u S6901 . 1 `S6895 1 . 1 0 `uc 1 asByte 1 0 ]
-[v getEv@f f `S6901  1 a 1 44 ]
+[u S6907 . 1 `S6901 1 . 1 0 `uc 1 asByte 1 0 ]
+[v getEv@f f `S6907  1 a 1 30 ]
 "1123
 [v getEv@tableIndex tableIndex `uc  1 p 1 wreg ]
-[v getEv@evNum evNum `uc  1 p 1 42 ]
+[v getEv@evNum evNum `uc  1 p 1 18 ]
 "1125
-[v getEv@tableIndex tableIndex `uc  1 p 1 45 ]
+[v getEv@tableIndex tableIndex `uc  1 p 1 31 ]
 "1153
 } 0
 "1191
@@ -6268,58 +6268,58 @@ FLASH_NVM_TYPE 1
 {
 [v getEVs@tableIndex tableIndex `uc  1 p 1 wreg ]
 "1200
-[v getEVs@evIdx evIdx `uc  1 a 1 43 ]
+[v getEVs@evIdx evIdx `uc  1 a 1 29 ]
 "1193
-[v getEVs@evNum evNum `uc  1 a 1 45 ]
-[s S6895 . 1 `uc 1 eVsUsed 1 0 :4:0 
+[v getEVs@evNum evNum `uc  1 a 1 31 ]
+[s S6901 . 1 `uc 1 eVsUsed 1 0 :4:0 
 `uc 1 continued 1 0 :1:4 
 `uc 1 continuation 1 0 :1:5 
 `uc 1 forceOwnNN 1 0 :1:6 
 `uc 1 freeEntry 1 0 :1:7 
 ]
 "1192
-[u S6901 . 1 `S6895 1 . 1 0 `uc 1 asByte 1 0 ]
-[v getEVs@f f `S6901  1 a 1 42 ]
+[u S6907 . 1 `S6901 1 . 1 0 `uc 1 asByte 1 0 ]
+[v getEVs@f f `S6907  1 a 1 28 ]
 "1191
 [v getEVs@tableIndex tableIndex `uc  1 p 1 wreg ]
 "1195
-[v getEVs@tableIndex tableIndex `uc  1 p 1 44 ]
+[v getEVs@tableIndex tableIndex `uc  1 p 1 30 ]
 "1218
 } 0
 "1290
 [v _validStart validStart `(E23308  1 e 1 0 ]
 {
 [v validStart@tableIndex tableIndex `uc  1 p 1 wreg ]
-[s S6895 . 1 `uc 1 eVsUsed 1 0 :4:0 
+[s S6901 . 1 `uc 1 eVsUsed 1 0 :4:0 
 `uc 1 continued 1 0 :1:4 
 `uc 1 continuation 1 0 :1:5 
 `uc 1 forceOwnNN 1 0 :1:6 
 `uc 1 freeEntry 1 0 :1:7 
 ]
 "1291
-[u S6901 . 1 `S6895 1 . 1 0 `uc 1 asByte 1 0 ]
-[v validStart@f f `S6901  1 a 1 41 ]
+[u S6907 . 1 `S6901 1 . 1 0 `uc 1 asByte 1 0 ]
+[v validStart@f f `S6907  1 a 1 17 ]
 "1290
 [v validStart@tableIndex tableIndex `uc  1 p 1 wreg ]
 "1295
-[v validStart@tableIndex tableIndex `uc  1 p 1 40 ]
+[v validStart@tableIndex tableIndex `uc  1 p 1 16 ]
 "1301
 } 0
 "1003
 [v _findEvent findEvent `(uc  1 e 1 0 ]
 {
 "1009
-[v findEvent@en en `us  1 a 2 20 ]
-[v findEvent@nn nn `us  1 a 2 18 ]
+[v findEvent@en en `us  1 a 2 38 ]
+[v findEvent@nn nn `us  1 a 2 36 ]
 "1008
-[v findEvent@tableIndex tableIndex `uc  1 a 1 24 ]
+[v findEvent@tableIndex tableIndex `uc  1 a 1 42 ]
 "1006
-[v findEvent@chainIdx chainIdx `uc  1 a 1 23 ]
+[v findEvent@chainIdx chainIdx `uc  1 a 1 41 ]
 "1005
-[v findEvent@hash hash `uc  1 a 1 22 ]
+[v findEvent@hash hash `uc  1 a 1 40 ]
 "1003
-[v findEvent@nodeNumber nodeNumber `us  1 p 2 12 ]
-[v findEvent@eventNumber eventNumber `us  1 p 2 14 ]
+[v findEvent@nodeNumber nodeNumber `us  1 p 2 30 ]
+[v findEvent@eventNumber eventNumber `us  1 p 2 32 ]
 "1033
 } 0
 "1227
@@ -6327,32 +6327,32 @@ FLASH_NVM_TYPE 1
 {
 [v getNN@tableIndex tableIndex `uc  1 p 1 wreg ]
 "1229
-[v getNN@lo lo `us  1 a 2 2 ]
+[v getNN@lo lo `us  1 a 2 20 ]
 "1228
-[v getNN@hi hi `us  1 a 2 0 ]
-[s S6895 . 1 `uc 1 eVsUsed 1 0 :4:0 
+[v getNN@hi hi `us  1 a 2 18 ]
+[s S6901 . 1 `uc 1 eVsUsed 1 0 :4:0 
 `uc 1 continued 1 0 :1:4 
 `uc 1 continuation 1 0 :1:5 
 `uc 1 forceOwnNN 1 0 :1:6 
 `uc 1 freeEntry 1 0 :1:7 
 ]
 "1230
-[u S6901 . 1 `S6895 1 . 1 0 `uc 1 asByte 1 0 ]
-[v getNN@f f `S6901  1 a 1 4 ]
+[u S6907 . 1 `S6901 1 . 1 0 `uc 1 asByte 1 0 ]
+[v getNN@f f `S6907  1 a 1 22 ]
 "1227
 [v getNN@tableIndex tableIndex `uc  1 p 1 wreg ]
 "1232
-[v getNN@tableIndex tableIndex `uc  1 p 1 5 ]
+[v getNN@tableIndex tableIndex `uc  1 p 1 23 ]
 "1239
 } 0
 "1321
 [v _getHash getHash `(uc  1 e 1 0 ]
 {
 "1322
-[v getHash@hash hash `uc  1 a 1 11 ]
+[v getHash@hash hash `uc  1 a 1 29 ]
 "1321
-[v getHash@nn nn `us  1 p 2 6 ]
-[v getHash@en en `us  1 p 2 8 ]
+[v getHash@nn nn `us  1 p 2 24 ]
+[v getHash@en en `us  1 p 2 26 ]
 "1329
 } 0
 "1248
@@ -6360,13 +6360,13 @@ FLASH_NVM_TYPE 1
 {
 [v getEN@tableIndex tableIndex `uc  1 p 1 wreg ]
 "1250
-[v getEN@lo lo `us  1 a 2 44 ]
+[v getEN@lo lo `us  1 a 2 20 ]
 "1249
-[v getEN@hi hi `us  1 a 2 42 ]
+[v getEN@hi hi `us  1 a 2 18 ]
 "1248
 [v getEN@tableIndex tableIndex `uc  1 p 1 wreg ]
 "1252
-[v getEN@tableIndex tableIndex `uc  1 p 1 46 ]
+[v getEN@tableIndex tableIndex `uc  1 p 1 22 ]
 "1255
 } 0
 "595 C:\Users\ianwh\github\Universal-VLCB/main.c
@@ -6374,50 +6374,50 @@ FLASH_NVM_TYPE 1
 {
 [v configIO@i i `uc  1 p 1 wreg ]
 "597
-[v configIO@type type `uc  1 a 1 6 ]
+[v configIO@type type `uc  1 a 1 29 ]
 "596
-[v configIO@action action `uc  1 a 1 5 ]
+[v configIO@action action `uc  1 a 1 28 ]
 "595
 [v configIO@i i `uc  1 p 1 wreg ]
 "599
-[v configIO@i i `uc  1 p 1 7 ]
+[v configIO@i i `uc  1 p 1 30 ]
 "635
 } 0
-"553 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
+"555 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
 [v _writeNVM writeNVM `(uc  1 e 1 0 ]
 {
 [v writeNVM@type type `E23277  1 p 1 wreg ]
 [v writeNVM@type type `E23277  1 p 1 wreg ]
-[v writeNVM@index index `um  1 p 3 37 ]
-[v writeNVM@value value `uc  1 p 1 40 ]
-[v writeNVM@type type `E23277  1 p 1 43 ]
-"562
+[v writeNVM@index index `um  1 p 3 13 ]
+[v writeNVM@value value `uc  1 p 1 16 ]
+[v writeNVM@type type `E23277  1 p 1 19 ]
+"564
 } 0
-"507
+"509
 [v _FLASH_Write FLASH_Write `(uc  1 e 1 0 ]
 {
-[v FLASH_Write@index index `um  1 p 3 29 ]
-[v FLASH_Write@value value `uc  1 p 1 32 ]
-"544
+[v FLASH_Write@index index `um  1 p 3 5 ]
+[v FLASH_Write@value value `uc  1 p 1 8 ]
+"546
 } 0
-"469
+"471
 [v _loadFlashBlock loadFlashBlock `(v  1 e 1 0 ]
 {
-"497
+"499
 } 0
-"395
+"397
 [v _flushFlashBlock flushFlashBlock `(v  1 e 1 0 ]
 {
-"396
-[v flushFlashBlock@interruptEnabled interruptEnabled `uc  1 a 1 28 ]
-"464
+"398
+[v flushFlashBlock@interruptEnabled interruptEnabled `uc  1 a 1 4 ]
+"466
 } 0
-"344
+"346
 [v _eraseFlashBlock eraseFlashBlock `(v  1 e 1 0 ]
 {
-"345
-[v eraseFlashBlock@interruptEnabled interruptEnabled `uc  1 a 1 27 ]
-"388
+"347
+[v eraseFlashBlock@interruptEnabled interruptEnabled `uc  1 a 1 3 ]
+"390
 } 0
 "423 C:\Users\ianwh\github\Universal-VLCB/main.c
 [v _APP_isSuitableTimeToWriteFlash APP_isSuitableTimeToWriteFlash `(E23231  1 e 1 0 ]
@@ -6429,38 +6429,38 @@ FLASH_NVM_TYPE 1
 {
 "719
 } 0
-"218 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
+"220 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
 [v _EEPROM_Write EEPROM_Write `(uc  1 e 1 0 ]
 {
-[v EEPROM_Write@index index `um  1 p 3 32 ]
-[v EEPROM_Write@value value `uc  1 p 1 35 ]
-"240
+[v EEPROM_Write@index index `um  1 p 3 8 ]
+[v EEPROM_Write@value value `uc  1 p 1 11 ]
+"242
 } 0
 "639 C:\Users\ianwh\github/VLCBlib_PIC/mns.c
 [v _updateModuleErrorStatus updateModuleErrorStatus `(v  1 e 1 0 ]
 {
 "643
 } 0
-"248 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
+"250 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
 [v _EEPROM_WriteNoVerify EEPROM_WriteNoVerify `(uc  1 e 1 0 ]
 {
-"249
-[v EEPROM_WriteNoVerify@interruptEnabled interruptEnabled `uc  1 a 1 31 ]
-"248
-[v EEPROM_WriteNoVerify@index index `um  1 p 3 24 ]
-[v EEPROM_WriteNoVerify@value value `uc  1 p 1 27 ]
-"306
+"251
+[v EEPROM_WriteNoVerify@interruptEnabled interruptEnabled `uc  1 a 1 7 ]
+"250
+[v EEPROM_WriteNoVerify@index index `um  1 p 3 0 ]
+[v EEPROM_WriteNoVerify@value value `uc  1 p 1 3 ]
+"308
 } 0
 "242 C:\Users\ianwh\github\Universal-VLCB/digitalOut.c
 [v _setDigitalOutput setDigitalOutput `(v  1 e 1 0 ]
 {
 [v setDigitalOutput@io io `uc  1 p 1 wreg ]
 "243
-[v setDigitalOutput@pinState pinState `E23308  1 a 1 37 ]
+[v setDigitalOutput@pinState pinState `E23308  1 a 1 13 ]
 "242
 [v setDigitalOutput@io io `uc  1 p 1 wreg ]
-[v setDigitalOutput@state state `uc  1 p 1 36 ]
-[v setDigitalOutput@io io `uc  1 p 1 38 ]
+[v setDigitalOutput@state state `uc  1 p 1 12 ]
+[v setDigitalOutput@io io `uc  1 p 1 14 ]
 "265
 } 0
 "272
@@ -6468,8 +6468,8 @@ FLASH_NVM_TYPE 1
 {
 [v setOutputPin@io io `uc  1 p 1 wreg ]
 [v setOutputPin@io io `uc  1 p 1 wreg ]
-[v setOutputPin@state state `E23308  1 p 1 28 ]
-[v setOutputPin@io io `uc  1 p 1 31 ]
+[v setOutputPin@state state `E23308  1 p 1 4 ]
+[v setOutputPin@io io `uc  1 p 1 7 ]
 "322
 } 0
 "182 C:\Users\ianwh\github/VLCBlib_PIC/nv.c
@@ -6477,37 +6477,37 @@ FLASH_NVM_TYPE 1
 {
 [v getNV@index index `uc  1 p 1 wreg ]
 [v getNV@index index `uc  1 p 1 wreg ]
-[v getNV@index index `uc  1 p 1 27 ]
+[v getNV@index index `uc  1 p 1 3 ]
 "190
 } 0
-"570 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
+"572 C:\Users\ianwh\github/VLCBlib_PIC/nvm.c
 [v _readNVM readNVM `(s  1 e 2 0 ]
 {
 [v readNVM@type type `E23277  1 p 1 wreg ]
 [v readNVM@type type `E23277  1 p 1 wreg ]
-[v readNVM@index index `um  1 p 3 30 ]
-[v readNVM@type type `E23277  1 p 1 35 ]
-"584
+[v readNVM@index index `um  1 p 3 6 ]
+[v readNVM@type type `E23277  1 p 1 11 ]
+"586
 } 0
-"315
+"317
 [v _FLASH_Read FLASH_Read `(uc  1 s 1 FLASH_Read ]
 {
-[v FLASH_Read@address address `um  1 p 3 24 ]
-"337
+[v FLASH_Read@address address `um  1 p 3 0 ]
+"339
 } 0
-"171
+"173
 [v _EEPROM_Read EEPROM_Read `(uc  1 e 1 0 ]
 {
-[v EEPROM_Read@index index `um  1 p 3 24 ]
-"210
+[v EEPROM_Read@index index `um  1 p 3 0 ]
+"212
 } 0
 "637 C:\Users\ianwh\github\Universal-VLCB/main.c
 [v _configDirection configDirection `(v  1 e 1 0 ]
 {
 [v configDirection@i i `uc  1 p 1 wreg ]
 [v configDirection@i i `uc  1 p 1 wreg ]
-[v configDirection@dir dir `uc  1 p 1 24 ]
-[v configDirection@i i `uc  1 p 1 27 ]
+[v configDirection@dir dir `uc  1 p 1 0 ]
+[v configDirection@i i `uc  1 p 1 3 ]
 "678
 } 0
 "685
@@ -6515,8 +6515,8 @@ FLASH_NVM_TYPE 1
 {
 [v configAnalogue@i i `uc  1 p 1 wreg ]
 [v configAnalogue@i i `uc  1 p 1 wreg ]
-[v configAnalogue@ana ana `uc  1 p 1 24 ]
-[v configAnalogue@i i `uc  1 p 1 27 ]
+[v configAnalogue@ana ana `uc  1 p 1 0 ]
+[v configAnalogue@i i `uc  1 p 1 3 ]
 "749
 } 0
 "100 C:\Users\ianwh\github\Universal-VLCB/universalEvents.c
@@ -6566,8 +6566,8 @@ FLASH_NVM_TYPE 1
 {
 "214
 } 0
-"1369 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
+"1370 C:\Users\ianwh\github/VLCBlib_PIC/vlcb.c
 [v _DEFAULT_ISR DEFAULT_ISR `IIH(v  1 e 1 0 ]
 {
-"1372
+"1373
 } 0

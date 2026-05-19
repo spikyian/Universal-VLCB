@@ -297,12 +297,16 @@ static Processed consumer2QProcessMessage(Message *m) {
         // OFF events work down through the EVs
         //int nextAction = getEv(tableIndex, EVperEVT-1);
         Action nextAction = evs[EVperEVT-1];
+        uint8_t firstAction = NO_ACTION;  // used to determine simultaneous flag for the end of actions
 
         for (e=EVperEVT-1; e>=1 ;e--) { 
             uint8_t nextSimultaneous;
-            uint8_t firstAction = NO_ACTION;  // used to determine simultaneous flag for the end of actions
-            action = nextAction;  // we don't mask out the SIMULTANEOUS flag so it could be specified in EVs
             
+            action = nextAction;  
+            // we don't mask out the SIMULTANEOUS flag so it could be specified in EVs                // record the first action we come to - which is actually the last action when doing an ON event
+            if (firstAction == NO_ACTION) {
+                firstAction = action;
+            }
 
             // get the Simultaneous flag from the next action
             if (e > 1) {
@@ -311,11 +315,10 @@ static Processed consumer2QProcessMessage(Message *m) {
             } else {
                 nextSimultaneous = firstAction & ACTION_SIMULTANEOUS;
             }
+            if (nextAction == ACTION_STOP_PROCESSING) {
+                nextSimultaneous = firstAction & ACTION_SIMULTANEOUS;
+            }
             if (action != NO_ACTION) {
-                // record the first action we come to - which is actually the last action when doing an ON event
-                if (firstAction == NO_ACTION) {
-                    firstAction = action;
-                }
                 action &= ACTION_MASK;
                 if (action <= NUM_ACTIONS) {
                     // check global consumed actions
@@ -522,7 +525,7 @@ Action peekTwoActionQueue(uint8_t index) {
 }
 
 /**
- * Delete an item in the queue. Replace the item with NO_ACTION.
+ * Delete an item in the queue. 
  * @param index the item index within the queue
  */
 void deleteTwoActionQueue(uint8_t index) {
@@ -534,7 +537,20 @@ void deleteTwoActionQueue(uint8_t index) {
             index -= ACTION_EXPEDITED_QUEUE_SIZE;
         }
         if (index == expeditedWriteIndex) return; // at end
-        expeditedQueueBuf[index] = NO_ACTION;
+        
+        // Move the remaining Actions up
+        for ( ; index != expeditedWriteIndex; index++) {
+            if (index == ACTION_EXPEDITED_QUEUE_SIZE) {
+                index = 0;
+            }
+            expeditedQueueBuf[index] = expeditedQueueBuf[(index+1)%ACTION_EXPEDITED_QUEUE_SIZE];
+        }
+        // Adjust the write pointer
+        if (expeditedWriteIndex == 0) {
+            expeditedWriteIndex = ACTION_EXPEDITED_QUEUE_SIZE-1;
+        } else {
+            expeditedWriteIndex--;
+        }
         return;
     }
     index -= qty;
@@ -546,10 +562,53 @@ void deleteTwoActionQueue(uint8_t index) {
             index -= ACTION_NORMAL_QUEUE_SIZE;
         }
         if (index == normalWriteIndex) return; // at end
-        normalQueueBuf[index] = NO_ACTION;
+        
+        // Move the remaining Actions up
+        for ( ; index != normalWriteIndex; index++) {
+            if (index == ACTION_NORMAL_QUEUE_SIZE) {
+                index = 0;
+            }
+            normalQueueBuf[index] = normalQueueBuf[(index+1)%ACTION_NORMAL_QUEUE_SIZE];
+        }
+        // Adjust the write pointer
+        if (normalWriteIndex == 0) {
+            normalWriteIndex = ACTION_NORMAL_QUEUE_SIZE-1;
+        } else {
+            normalWriteIndex--;
+        }
         return;
     }
 }
+
+/**
+ * Delete an item in the queue. Replace the item with NO_ACTION but preserve SIMULTANEOUS.
+ * @param index the item index within the queue
+ *
+void deleteTwoActionQueue(uint8_t index) {
+    uint8_t qty;
+    qty = (expeditedWriteIndex - expeditedReadIndex) & (ACTION_EXPEDITED_QUEUE_SIZE -1);
+    if (index < qty) {
+        index += expeditedReadIndex;
+        if (index >= ACTION_EXPEDITED_QUEUE_SIZE) {
+            index -= ACTION_EXPEDITED_QUEUE_SIZE;
+        }
+        if (index == expeditedWriteIndex) return; // at end
+        expeditedQueueBuf[index] &= ACTION_SIMULTANEOUS;
+        return;
+    }
+    index -= qty;
+    qty = (normalWriteIndex - normalReadIndex) & (ACTION_NORMAL_QUEUE_SIZE -1);
+    if (index < qty) {
+        if (normalReadIndex == normalWriteIndex) return;    // empty
+        index += normalReadIndex;
+        if (index >= ACTION_NORMAL_QUEUE_SIZE) {
+            index -= ACTION_NORMAL_QUEUE_SIZE;
+        }
+        if (index == normalWriteIndex) return; // at end
+        normalQueueBuf[index] &= ACTION_SIMULTANEOUS;
+        return;
+    }
+} */
 
 /**
  * Set the expedited flag so that subsequent pushes are added to the front of the queue.
