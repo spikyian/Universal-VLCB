@@ -44,7 +44,6 @@
 //
 // NV service
 //
-#define NV_NUM  (15+7*NUM_IO)
 #if defined(_18F66K80_FAMILY_)
 #define NV_ADDRESS  0xFF80
 #define NV_NVM_TYPE FLASH_NVM_TYPE
@@ -84,10 +83,6 @@
 #define EVENT_TABLE_WIDTH   10  // This the the width of the table - not the 
                                 // number of EVs per event as multiple rows in
                                 // the table can be used to store an event
-#define NUM_EVENTS          255  // The number of rows in the event table. The
-                                // actual number of events may be less than this
-                                // if any events use more the 1 row.
-#define EVperEVT            20  // number of EVs per event
 #define EV_FILL             0
 #define NO_ACTION           0
 
@@ -96,13 +91,13 @@
 #endif
 #if defined(_18F66K80_FAMILY_)
 #ifdef __18F25K80
-#define EVENT_TABLE_ADDRESS               0x6F80      //(AT_NV - sizeof(EventTable)*NUM_EVENTS) Size=256 * 22 = 5632(0x1600) bytes
+#define EVENT_TABLE_ADDRESS               0x6F80      //(AT_NV - sizeof(EventTable)*PARAM_NUM_EVENTS) Size=256 * 22 = 5632(0x1600) bytes
 #endif
 #ifdef __18F26K80
     #ifdef CANXIO
-        #define EVENT_TABLE_ADDRESS       0xE940      //(AT_NV - sizeof(EventTable)*NUM_EVENTS) Size=256 * 22 = 4096(0x1000) bytes   FF40 - 1600 = E940 (note eventable size currently 16 but allow for max of 22)
+        #define EVENT_TABLE_ADDRESS       0xE940      //(AT_NV - sizeof(EventTable)*PARAM_NUM_EVENTS) Size=256 * 22 = 4096(0x1000) bytes   FF40 - 1600 = E940 (note eventable size currently 16 but allow for max of 22)
     #else
-        #define EVENT_TABLE_ADDRESS       0xEF80      //(AT_NV - sizeof(EventTable)*NUM_EVENTS) Size=256 * 22 = 5632(0x1600) bytes
+        #define EVENT_TABLE_ADDRESS       0xEF80      //(AT_NV - sizeof(EventTable)*PARAM_NUM_EVENTS) Size=256 * 22 = 5632(0x1600) bytes
     #endif    
 #endif
 #endif
@@ -155,7 +150,7 @@
 #define PARAM_MODULE_ID         MTYP_CANBIP
 #define PARAM_MAJOR_VERSION     4
 #define PARAM_MINOR_VERSION     'd'
-#define PARAM_BUILD_VERSION     8
+#define PARAM_BUILD_VERSION     9
 // Module name - must be 7 characters
 #define NAME    "BIP    "
 #else
@@ -163,7 +158,7 @@
 #define PARAM_MODULE_ID         MTYP_CANXIO
 #define PARAM_MAJOR_VERSION     4
 #define PARAM_MINOR_VERSION     'd'
-#define PARAM_BUILD_VERSION     8
+#define PARAM_BUILD_VERSION     9
 // Module name - must be 7 characters
 #define NAME    "XIO    "
 #else
@@ -171,22 +166,22 @@
 #define PARAM_MODULE_ID         MTYP_CANCDU_U
 #define PARAM_MAJOR_VERSION     4
 #define PARAM_MINOR_VERSION     'd'
-#define PARAM_BUILD_VERSION     8
+#define PARAM_BUILD_VERSION     9
 // Module name - must be 7 characters
 #define NAME    "CDU_U  "
 #else
 #define PARAM_MODULE_ID         MTYP_CANMIO
 #define PARAM_MAJOR_VERSION     4
 #define PARAM_MINOR_VERSION     'd'
-#define PARAM_BUILD_VERSION     8
+#define PARAM_BUILD_VERSION     9
 // Module name - must be 7 characters
 #define NAME    "MIO    "
 #endif
 #endif
 #endif
 
-#define PARAM_NUM_NV            NV_NUM
-#define PARAM_NUM_EVENTS        NUM_EVENTS
+#define PARAM_NUM_NV            (15+7*NUM_IO)
+#define PARAM_NUM_EVENTS        255
 #define PARAM_NUM_EV_EVENT      20
 
 // LEDs and PB                                 // GREEN is 0 YELLOW is 1
@@ -199,6 +194,15 @@
 #define APP_writeLED1(state)   (LATBbits.LATB7=state)   // GREEN true is on
 #define APP_writeLED2(state)   (LATBbits.LATB6=state)   // YELLOW true is on 
 #define APP_pbPressed()        (!(PORTAbits.RA2))       // where the push button is connected. True when pressed
+
+/******************************************************************************
+* Now the VLCBlib_PIC options
+*******************************************************************************/
+//#define ASYNC_EEPROM            BUFFER
+#define STRINGENT_TX_QUEUE_DRAIN
+#define VLCB_VDD_GUARD          0x0B
+#define VLCB_VDD_WRITE_GUARD
+
 
 /******************************************************************************
 * Now the Universal options

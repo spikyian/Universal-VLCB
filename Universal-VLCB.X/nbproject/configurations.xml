@@ -43,6 +43,8 @@
         <itemPath>../../VLCBlib_PIC/nvm.h</itemPath>
         <itemPath>../../VLCBlib_PIC/event_teach_large.h</itemPath>
         <itemPath>../../VLCBlib_PIC/event_consumer_action.h</itemPath>
+        <itemPath>../../VLCBlib_PIC/vlcb_config_k80.h</itemPath>
+        <itemPath>../../VLCBlib_PIC/vlcb_config_q83.h</itemPath>
       </logicalFolder>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
@@ -86,6 +88,7 @@
         <itemPath>../../VLCBlib_PIC/can18_ecan.c</itemPath>
         <itemPath>../../VLCBlib_PIC/event_teach_large.c</itemPath>
         <itemPath>../../VLCBlib_PIC/event_producer_happening.c</itemPath>
+        <itemPath>../../VLCBlib_PIC/asyncEEPROM_buffer.c</itemPath>
       </logicalFolder>
     </logicalFolder>
   </logicalFolder>
@@ -105,11 +108,11 @@
         <targetPluginBoard></targetPluginBoard>
         <platformTool>noID</platformTool>
         <languageToolchain>XC8</languageToolchain>
-        <languageToolchainVersion>3.00</languageToolchainVersion>
+        <languageToolchainVersion>3.10</languageToolchainVersion>
         <platform>3</platform>
       </toolsSet>
       <packs>
-        <pack name="PIC18F-Q_DFP" vendor="Microchip" version="1.27.449"/>
+        <pack name="PIC18F-Q_DFP" vendor="Microchip" version="1.31.492"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>
@@ -121,12 +124,12 @@
         <archiverTool>
         </archiverTool>
         <loading>
-          <makeArtifact PL="../../../MPLABworkspace/CBUS_PIC_Bootloader.X"
+          <makeArtifact PL="../../CBUS_PIC_Bootloader/CBUS_PIC_Bootloader.X"
                         CT="1"
                         CN="PIC18F27Q83_canmio"
                         AC="false"
                         BL="true"
-                        WD="../../../MPLABworkspace/CBUS_PIC_Bootloader.X"
+                        WD="../../CBUS_PIC_Bootloader/CBUS_PIC_Bootloader.X"
                         BC="${MAKE}  -f Makefile CONF=PIC18F27Q83_canmio"
                         DBC="${MAKE}  -f Makefile CONF=PIC18F27Q83_canmio TYPE_IMAGE=DEBUG_RUN"
                         CC="rm -rf &quot;build/PIC18F27Q83_canmio&quot; &quot;dist/PIC18F27Q83_canmio&quot;"
@@ -407,9 +410,9 @@
         <targetDevice>PIC18F26K80</targetDevice>
         <targetHeader></targetHeader>
         <targetPluginBoard></targetPluginBoard>
-        <platformTool>PK5Tool</platformTool>
+        <platformTool>noID</platformTool>
         <languageToolchain>XC8</languageToolchain>
-        <languageToolchainVersion>3.00</languageToolchainVersion>
+        <languageToolchainVersion>3.10</languageToolchainVersion>
         <platform>3</platform>
       </toolsSet>
       <packs>
@@ -425,12 +428,12 @@
         <archiverTool>
         </archiverTool>
         <loading>
-          <makeArtifact PL="../../../MPLABworkspace/CBUS_PIC_Bootloader.X"
+          <makeArtifact PL="C:/Users/ianwh/github/CBUS_PIC_Bootloader/CBUS_PIC_Bootloader.X"
                         CT="1"
                         CN="PIC18F26K80_canmio"
-                        AC="false"
+                        AC="true"
                         BL="true"
-                        WD="../../../MPLABworkspace/CBUS_PIC_Bootloader.X"
+                        WD="C:/Users/ianwh/github/CBUS_PIC_Bootloader/CBUS_PIC_Bootloader.X"
                         BC="${MAKE}  -f Makefile CONF=PIC18F26K80_canmio"
                         DBC="${MAKE}  -f Makefile CONF=PIC18F26K80_canmio TYPE_IMAGE=DEBUG_RUN"
                         CC="rm -rf &quot;build/PIC18F26K80_canmio&quot; &quot;dist/PIC18F26K80_canmio&quot;"
@@ -458,6 +461,16 @@
         <makeCustomizationNormalizeHexFile>false</makeCustomizationNormalizeHexFile>
       </makeCustomizationType>
       <item path="../../VLCBlib_PIC/can18_can_2.c" ex="true" overriding="false">
+        <HI-TECH-COMP>
+        </HI-TECH-COMP>
+        <HI-TECH-LINK>
+        </HI-TECH-LINK>
+        <XC8-CO>
+        </XC8-CO>
+        <XC8-config-global>
+        </XC8-config-global>
+      </item>
+      <item path="../../VLCBlib_PIC/vlcb_config_q83.h" ex="true" overriding="false">
         <HI-TECH-COMP>
         </HI-TECH-COMP>
         <HI-TECH-LINK>
@@ -723,13 +736,13 @@
         <targetDevice>PIC18F27Q83</targetDevice>
         <targetHeader></targetHeader>
         <targetPluginBoard></targetPluginBoard>
-        <platformTool>PK5Tool</platformTool>
+        <platformTool>noID</platformTool>
         <languageToolchain>XC8</languageToolchain>
-        <languageToolchainVersion>2.46</languageToolchainVersion>
+        <languageToolchainVersion>3.10</languageToolchainVersion>
         <platform>3</platform>
       </toolsSet>
       <packs>
-        <pack name="PIC18F-Q_DFP" vendor="Microchip" version="1.25.433"/>
+        <pack name="PIC18F-Q_DFP" vendor="Microchip" version="1.31.492"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>
@@ -741,12 +754,12 @@
         <archiverTool>
         </archiverTool>
         <loading>
-          <makeArtifact PL="../../../MPLABworkspace/CBUS_PIC_Bootloader.X"
+          <makeArtifact PL="C:/Users/ianwh/github/CBUS_PIC_Bootloader/CBUS_PIC_Bootloader.X"
                         CT="1"
                         CN="PIC18F27Q83_canmio"
                         AC="false"
                         BL="true"
-                        WD="../../../MPLABworkspace/CBUS_PIC_Bootloader.X"
+                        WD="C:/Users/ianwh/github/CBUS_PIC_Bootloader/CBUS_PIC_Bootloader.X"
                         BC="${MAKE}  -f Makefile CONF=PIC18F27Q83_canmio"
                         DBC="${MAKE}  -f Makefile CONF=PIC18F27Q83_canmio TYPE_IMAGE=DEBUG_RUN"
                         CC="rm -rf &quot;build/PIC18F27Q83_canmio&quot; &quot;dist/PIC18F27Q83_canmio&quot;"
@@ -880,8 +893,14 @@
         <property key="communication.interface" value=""/>
         <property key="communication.interface.jtag" value="2wire"/>
         <property key="communication.speed" value="${communication.speed.default}"/>
+        <property key="debugoptions.debug-startup" value="Use system settings"/>
+        <property key="debugoptions.reset-behaviour" value="Use system settings"/>
         <property key="debugoptions.useswbreakpoints" value="false"/>
+        <property key="event.recorder.debugger.behavior" value="Running"/>
+        <property key="event.recorder.enabled" value="false"/>
+        <property key="event.recorder.scvd.files" value=""/>
         <property key="hwtoolclock.frcindebug" value="false"/>
+        <property key="lastid" value=""/>
         <property key="memories.aux" value="false"/>
         <property key="memories.bootflash" value="true"/>
         <property key="memories.configurationmemory" value="true"/>

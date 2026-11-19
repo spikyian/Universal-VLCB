@@ -233,6 +233,12 @@ void APP_factoryReset(void) {
 void APP_testMode(void) {
     
 }
+/**
+ * Early init does nothing
+ */
+void APP_earlyInit(void) {
+    
+}
 
 /**
  * Called upon power up.

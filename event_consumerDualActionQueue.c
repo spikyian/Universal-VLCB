@@ -404,9 +404,9 @@ static DiagnosticVal * consumer2QGetDiagnostic(uint8_t index) {
  */
 static uint8_t consumer2QEsdData(uint8_t index) {
     switch (index){
-        case 0:
-            return CONSUMER_EV_ACTIONS;
         case 1:
+            return CONSUMER_EV_ACTIONS;
+        case 2:
             return ACTION_SIZE;
         default:
             return 0;
@@ -632,7 +632,7 @@ void setNormalActions(void) {
  */
 void deleteActionRange(Action action, uint8_t number) {
     uint8_t tableIndex;
-    for (tableIndex=0; tableIndex < NUM_EVENTS; tableIndex++) {
+    for (tableIndex=0; tableIndex < PARAM_NUM_EVENTS; tableIndex++) {
         if (validStart(tableIndex)) {
             Boolean updated = FALSE;
             uint8_t e;

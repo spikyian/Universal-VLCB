@@ -36,7 +36,7 @@
  *
  * Created on 17 April 2017, 13:14
  */
-
+#include <xc.h>
 #include "module.h"
 
 #include "config.h"
