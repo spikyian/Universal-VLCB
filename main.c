@@ -281,32 +281,32 @@ void setup(void) {
         }
         switch (configs[io].port) {
             case 'A':
-                if (pu && (1 << io % 8))
+                if (pu && (1 << (io % 8)))                 
                     WPUA |= 1<<(configs[io].no);
                 else
                     WPUA &= ~(1<<(configs[io].no));
                 break;
             case 'B':
-                if (pu && (1 << io % 8))
+                if (pu && (1 << (io % 8)))
                     WPUB |= 1<<(configs[io].no);
                 else
                     WPUB &= ~(1<<(configs[io].no));
                 break;
             case 'C':
-                if (pu && (1 << io % 8))
+                if (pu && (1 << (io % 8)))
                     WPUC |= 1<<(configs[io].no);
                 else
                     WPUC &= ~(1<<(configs[io].no));
                 break;
 #ifdef CANXIO
             case 'D':
-                if (pu && (1 << io % 8))
+                if (pu && (1 << (io % 8)))
                     WPUD |= 1<<(configs[io].no);
                 else
                     WPUD &= ~(1<<(configs[io].no));
                 break;
             case 'E':
-                if (pu && (1 << io % 8))
+                if (pu && (1 << (io % 8)))
                     WPUE |= 1<<(configs[io].no);
                 else
                     WPUE &= ~(1<<(configs[io].no));
@@ -532,6 +532,7 @@ EventState APP_GetEventState(Happening h) {
 #endif
 #ifdef LEDSW
         case TYPE_LEDSW:
+            // fall through
 #endif
 #ifdef ANALOGUE
         case TYPE_ANALOGUE_IN:
@@ -763,7 +764,7 @@ void APP_lowIsr(void) {
 
 // Interrupt service routines
 void APP_highIsr(void) {
-#if defined(SERVO) || defined(BOUNCE) || defined (MULTI)
+#if defined(SERVO)  // || defined(BOUNCE) || defined (MULTI)
  /* service the servo pulse width timers */
     if (PIR1bits.TMR1IF) {
         timer1DoneInterruptHandler();
